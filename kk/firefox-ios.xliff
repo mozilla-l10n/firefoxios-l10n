@@ -155,6 +155,7 @@
       </trans-unit>
       <trans-unit id="Settings.DataManagement.SyncedHistoryDeletion.Message.v162" xml:space="preserve">
         <source>This deletes the selected data from this device, including browsing history synced from other devices. It won’t delete data on those devices.</source>
+        <target>Бұл таңдалған деректерді, соның ішінде басқа құрылғылардан синхрондалған шолу тарихын осы құрылғыдан өшіреді. Ол сол құрылғылардағы деректерді өшірмейді.</target>
         <note>Message of confirmation dialogue in Data Management. Displayed when browsing history is selected for deletion and the user has a sync account. Explains that selected data is deleted only from the current device and does not impact any other devices connected to the same account.</note>
       </trans-unit>
       <trans-unit id="This action will clear all of your private data, including history from your synced devices." xml:space="preserve">
@@ -376,6 +377,7 @@
       </trans-unit>
       <trans-unit id="LibraryPanel.History.ClearHistorySheet.Title.v162" xml:space="preserve">
         <source>Delete history, cookies, and other browsing data from %@, including history synced with other devices.</source>
+        <target>%@ ішінен тарихты, cookie файлдарын және басқа шолу деректерін, соның ішінде басқа құрылғылармен синхрондалған тарихты өшіру.</target>
         <note>Message of the confirmation dialogue to clear browsing data. Explains what data will be deleted, including history synced with other devices. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="LibraryPanel.History.LastFourWeeksOption.v138" xml:space="preserve">
@@ -3531,6 +3533,7 @@
       </trans-unit>
       <trans-unit id="DeleteLoginAlert.Message.Synced.v162" xml:space="preserve">
         <source>This will delete the password from %@ on all of your synced devices.</source>
+        <target>Бұл парольді барлық синхрондалған құрылғыларыңызда %@ ішінен өшіреді.</target>
         <note>Message in the password deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the password also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="DeleteLoginAlert.Title.v162" xml:space="preserve">
@@ -4067,6 +4070,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="CreditCard.Alert.DeleteCard.Message.v162" xml:space="preserve">
         <source>This will delete the card from %@ on all of your synced devices.</source>
+        <target>Бұл картаны барлық синхрондалған құрылғыларыңызда %@ ішінен өшіреді.</target>
         <note>Message in the card deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the card also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="CreditCard.Alert.DeleteCard.Title.v162" xml:space="preserve">
@@ -4883,6 +4887,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteMessage.v162" xml:space="preserve">
         <source>This will delete the address from %@ on all of your synced devices.</source>
+        <target>Бұл адресті барлық синхрондалған құрылғыларыңызда %@ ішінен өшіреді.</target>
         <note>Message in the address deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the address also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteTitle.v162" xml:space="preserve">
@@ -7867,6 +7872,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="VPN.Onboarding.Subheading.v162" xml:space="preserve">
         <source>Help hide your location from websites while you browse.</source>
+        <target>Шолу кезінде орналасқан жеріңізді веб-сайттардан жасыруға көмектеседі.</target>
         <note>Subtitle text on the VPN onboarding card. Explains that the VPN helps hide where the user is from the websites they visit.</note>
       </trans-unit>
       <trans-unit id="VPN.Onboarding.Title.v160" xml:space="preserve">
@@ -7876,6 +7882,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="VPN.Onboarding.TurnOnVPNButton.v162" xml:space="preserve">
         <source>Turn On VPN</source>
+        <target>VPN іске қосу</target>
         <note>Text on a button on the VPN onboarding card. Tapping it turns on the VPN.</note>
       </trans-unit>
       <trans-unit id="VPN.Onboarding.WifiBody.v160" xml:space="preserve">
@@ -8915,14 +8922,17 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Alert.Body.v162" xml:space="preserve">
         <source>%@ will stop syncing this device with your account. Your browsing data stays on this device.</source>
+        <target>%@ бұл құрылғыны тіркелгіңізбен синхрондауды тоқтатады. Шолу деректеріңіз осы құрылғыда қалады.</target>
         <note>Body of the disconnect confirmation dialog. Explains that syncing stops but local browsing data is preserved on the device. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Alert.Title.v162" xml:space="preserve">
         <source>Disconnect?</source>
+        <target>Байланысты үзу керек пе?</target>
         <note>Title of the confirmation dialog to disconnect the device from the user's account.</note>
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Button.Title.v162" xml:space="preserve">
         <source>Disconnect?</source>
+        <target>Байланысты үзу керек пе?</target>
         <note>Button in account settings that opens a confirmation dialog to disconnect the device and no longer sync it with the user's account.</note>
       </trans-unit>
       <trans-unit id="Settings.FxA.Title.v119" xml:space="preserve">
@@ -9182,6 +9192,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Sync.UpdateBanner.Body.v162" xml:space="preserve">
         <source>Your sync choices now apply only to this device.</source>
+        <target>Синхрондау таңдауларыңыз енді тек осы құрылғыға қолданылады.</target>
         <note>Body of the sync update banner in account settings. Explains that the user's sync preferences affect only the current device.</note>
       </trans-unit>
       <trans-unit id="Settings.Sync.UpdateBanner.LearnMore.v162" xml:space="preserve">
@@ -9191,6 +9202,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Sync.UpdateBanner.Title.v162" xml:space="preserve">
         <source>Sync Update</source>
+        <target>Синхрондауды жаңарту</target>
         <note>Title of the dismissible banner above Manage Account &amp; Devices in account settings, announcing that sync choices now apply only to this device.</note>
       </trans-unit>
       <trans-unit id="Settings.TechnicalData.Link.v136" xml:space="preserve">
@@ -9305,10 +9317,12 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.NoLocationsSubtitle.v162" xml:space="preserve">
         <source>Try again in a few minutes.</source>
+        <target>Бірнеше минуттан кейін қайталап көріңіз.</target>
         <note>Subtitle text shown on the VPN location picker screen when the app fails to load a list of locations. Suggests the user try loading the list of locations again soon. “Locations” here means the locations of VPN servers the user can connect to.</note>
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.NoLocationsTitle.v162" xml:space="preserve">
         <source>Couldn’t Load Locations</source>
+        <target>Орындарды жүктеу мүмкін болмады</target>
         <note>Title shown on the VPN location picker screen when the app fails to load a list of locations. “Locations” here means the locations of VPN servers the user can connect to.</note>
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.RecommendedMainText.v160" xml:space="preserve">
@@ -9786,6 +9800,7 @@ Sent from %2$@ 🦊 %3$@</source>
       </trans-unit>
       <trans-unit id="TabsTray.Sync.SignIn.Description.v162" xml:space="preserve">
         <source>Sign in to view open tabs on your other devices.</source>
+        <target>Басқа құрылғыларыңыздан ашық беттерді қарау үшін кіріңіз.</target>
         <note>Description shown in the synced tabs panel when the user is signed out. Signing in lets the user view tabs open on their other devices.</note>
       </trans-unit>
       <trans-unit id="TabsTray.Sync.SyncTabsDisabled.v116" xml:space="preserve">
@@ -10296,6 +10311,7 @@ Sent from %2$@ 🦊 %3$@</source>
       </trans-unit>
       <trans-unit id="VPN.ProxyLeakGuard.BlockedContentToast.v163" xml:space="preserve">
         <source>VPN Blocked Part of This Page To Protect Your Location</source>
+        <target>VPN орналасқан жеріңізді қорғау үшін осы беттің бөлігін бұғаттады</target>
         <note>Short notification (toast) shown at the bottom of the screen while the VPN is on, when a website tries to use a feature that would connect directly without the VPN, such as video or voice calls, live features, or some sign-in requests. Firefox blocks that part of the page because it could reveal the user’s real location.</note>
       </trans-unit>
       <trans-unit id="VPN.ProxyLeakGuard.LearnMoreButton.v163" xml:space="preserve">
