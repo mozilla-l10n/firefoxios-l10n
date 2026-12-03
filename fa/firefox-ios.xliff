@@ -155,6 +155,7 @@
       </trans-unit>
       <trans-unit id="Settings.DataManagement.SyncedHistoryDeletion.Message.v162" xml:space="preserve">
         <source>This deletes the selected data from this device, including browsing history synced from other devices. It won’t delete data on those devices.</source>
+        <target>این کار داده‌های انتخاب‌شده، از جمله تاریخچهٔ مرور همگام‌شده از دستگاه‌های دیگر، را از این دستگاه حذف می‌کند. داده‌های آن دستگاه‌ها حذف نمی‌شوند.</target>
         <note>Message of confirmation dialogue in Data Management. Displayed when browsing history is selected for deletion and the user has a sync account. Explains that selected data is deleted only from the current device and does not impact any other devices connected to the same account.</note>
       </trans-unit>
       <trans-unit id="This action will clear all of your private data, including history from your synced devices." xml:space="preserve">
@@ -376,6 +377,7 @@
       </trans-unit>
       <trans-unit id="LibraryPanel.History.ClearHistorySheet.Title.v162" xml:space="preserve">
         <source>Delete history, cookies, and other browsing data from %@, including history synced with other devices.</source>
+        <target>حذف تاریخچه، کلوچک‌ها و دیگر داده‌های مرور از %@، از جمله تاریخچهٔ همگام‌شده با دستگاه‌های دیگر.</target>
         <note>Message of the confirmation dialogue to clear browsing data. Explains what data will be deleted, including history synced with other devices. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="LibraryPanel.History.LastFourWeeksOption.v138" xml:space="preserve">
@@ -4068,10 +4070,12 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="CreditCard.Alert.DeleteCard.Message.v162" xml:space="preserve">
         <source>This will delete the card from %@ on all of your synced devices.</source>
+        <target>این کار کارت را از %@ در همهٔ دستگاه‌های همگام‌شدهٔ شما حذف می‌کند.</target>
         <note>Message in the card deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the card also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="CreditCard.Alert.DeleteCard.Title.v162" xml:space="preserve">
         <source>Delete Card?</source>
+        <target>کارت حذف شود؟</target>
         <note>Title of the confirmation dialog shown when the user deletes a saved credit card.</note>
       </trans-unit>
       <trans-unit id="CreditCard.SnackBar.CancelRemoveCardButton.v112" xml:space="preserve">
@@ -4878,14 +4882,17 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteButton.v162" xml:space="preserve">
         <source>Delete</source>
+        <target>حذف</target>
         <note>Primary button in the address deletion confirmation dialog. Tapping it deletes the saved address.</note>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteMessage.v162" xml:space="preserve">
         <source>This will delete the address from %@ on all of your synced devices.</source>
+        <target>این کار نشانی را از %@ در همهٔ دستگاه‌های همگام‌شدهٔ شما حذف می‌کند.</target>
         <note>Message in the address deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the address also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteTitle.v162" xml:space="preserve">
         <source>Delete Address?</source>
+        <target>نشانی حذف شود؟</target>
         <note>Title of the confirmation dialog shown when the user deletes a saved address.</note>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.Message.v129" xml:space="preserve">
@@ -5572,6 +5579,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="FirefoxHomepage.ContextualMenu.ChangeWallpaper.v162" xml:space="preserve">
         <source>Change Wallpaper…</source>
+        <target>تغییر پس‌زمینه…</target>
         <note>The title of the context menu action shown when long pressing an empty area of the Firefox homepage. Tapping it opens the wallpaper settings screen.</note>
       </trans-unit>
       <trans-unit id="FirefoxHomepage.FeltDeletion.Link.v122" xml:space="preserve">
@@ -8917,14 +8925,17 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Alert.Body.v162" xml:space="preserve">
         <source>%@ will stop syncing this device with your account. Your browsing data stays on this device.</source>
+        <target>‏%@ همگام‌سازی این دستگاه با حساب شما را متوقف می‌کند. داده‌های مرور شما روی این دستگاه می‌مانند.</target>
         <note>Body of the disconnect confirmation dialog. Explains that syncing stops but local browsing data is preserved on the device. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Alert.Title.v162" xml:space="preserve">
         <source>Disconnect?</source>
+        <target>قطع اتصال؟</target>
         <note>Title of the confirmation dialog to disconnect the device from the user's account.</note>
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Button.Title.v162" xml:space="preserve">
         <source>Disconnect?</source>
+        <target>قطع اتصال؟</target>
         <note>Button in account settings that opens a confirmation dialog to disconnect the device and no longer sync it with the user's account.</note>
       </trans-unit>
       <trans-unit id="Settings.FxA.Title.v119" xml:space="preserve">
@@ -9184,14 +9195,17 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Sync.UpdateBanner.Body.v162" xml:space="preserve">
         <source>Your sync choices now apply only to this device.</source>
+        <target>انتخاب‌های همگام‌سازی شما اکنون فقط برای این دستگاه اعمال می‌شوند.</target>
         <note>Body of the sync update banner in account settings. Explains that the user's sync preferences affect only the current device.</note>
       </trans-unit>
       <trans-unit id="Settings.Sync.UpdateBanner.LearnMore.v162" xml:space="preserve">
         <source>Learn more…</source>
+        <target>بیشتر بدانید…</target>
         <note>Link in the sync update banner in account settings that opens more information about sync choices applying only to the current device.</note>
       </trans-unit>
       <trans-unit id="Settings.Sync.UpdateBanner.Title.v162" xml:space="preserve">
         <source>Sync Update</source>
+        <target>به‌روزرسانی همگام‌سازی</target>
         <note>Title of the dismissible banner above Manage Account &amp; Devices in account settings, announcing that sync choices now apply only to this device.</note>
       </trans-unit>
       <trans-unit id="Settings.TechnicalData.Link.v136" xml:space="preserve">
@@ -9648,150 +9662,187 @@ Sent from %2$@ 🦊 %3$@</source>
     <body>
       <trans-unit id="TabGroups.Accessibility.DoneButton.v163" xml:space="preserve">
         <source>Done</source>
+        <target>انجام شد</target>
         <note>VoiceOver label for a checkmark button. It returns to browsing from the open tabs screen, finishes tab selection, closes the selected tabs panel, or saves changes in the tab group editor.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupColor.v163" xml:space="preserve">
         <source>Group color</source>
+        <target>رنگ گروه</target>
         <note>VoiceOver label for the set of tab group color options; only one color can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupIcon.v163" xml:space="preserve">
         <source>Group icon</source>
+        <target>نقشک گروه</target>
         <note>VoiceOver label for the set of tab group icon options; only one icon can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupNameRequired.v163" xml:space="preserve">
         <source>Group name required</source>
+        <target>نام گروه الزامی است</target>
         <note>VoiceOver label for the tab group name field, not a validation error. The field must be filled in; its typed value is announced separately.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.MenuButton.v163" xml:space="preserve">
         <source>Tab groups menu</source>
+        <target>منوی گروه‌های زبانه</target>
         <note>VoiceOver label for the button above the grid of open tabs. Opens a menu for switching between tab groups and ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.NewTabButton.v163" xml:space="preserve">
         <source>New tab</source>
+        <target>زبانهٔ جدید</target>
         <note>VoiceOver label for the plus button in the toolbar below the grid of open tabs. Opens a new tab.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.OptionsButton.v163" xml:space="preserve">
         <source>Tab group options</source>
+        <target>گزینه‌های گروه زبانه</target>
         <note>VoiceOver label for the options button above the grid of open tabs. Opens the management menu for the current group or ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Cancel.v163" xml:space="preserve">
         <source>Cancel</source>
+        <target>لغو</target>
         <note>Button that cancels deleting or ungrouping a tab group and dismisses the dialogue window.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseAllTabs.v163" xml:space="preserve">
         <source>Close All Tabs (%@)</source>
+        <target>بستن همهٔ زبانه‌ها (%@)</target>
         <note>Menu action in the open tabs screen and the browser toolbar. Closes all tabs in the current group, or all ungrouped tabs when viewing that list. %@ is the number of tabs. It can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseSelectionButton.v163" xml:space="preserve">
         <source>Close</source>
+        <target>بستن</target>
         <note>Tab selection mode. Button that opens a menu with an action to close all selected tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseTabsOlderThan.v163" xml:space="preserve">
         <source>Close Tabs Older Than…</source>
+        <target>بستن زبانه‌های قدیمی‌تر از…</target>
         <note>Item in the tab group management menu. Opens a secondary menu to close tabs older than a given time. Time options such as “1 Day Ago” are separate menu items.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Blue.v163" xml:space="preserve">
         <source>Blue</source>
+        <target>آبی</target>
         <note>VoiceOver label for the blue color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Cyan.v163" xml:space="preserve">
         <source>Cyan</source>
+        <target>فیروزه‌ای</target>
         <note>VoiceOver label for the cyan color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Default.v163" xml:space="preserve">
         <source>Default, no color</source>
+        <target>پیش‌گزیده، بدون رنگ</target>
         <note>VoiceOver label for the default, no-color option in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Gray.v163" xml:space="preserve">
         <source>Gray</source>
+        <target>خاکستری</target>
         <note>VoiceOver label for the gray color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Green.v163" xml:space="preserve">
         <source>Green</source>
+        <target>سبز</target>
         <note>VoiceOver label for the green color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Orange.v163" xml:space="preserve">
         <source>Orange</source>
+        <target>نارنجی</target>
         <note>VoiceOver label for the orange color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Pink.v163" xml:space="preserve">
         <source>Pink</source>
+        <target>صورتی</target>
         <note>VoiceOver label for the pink color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Purple.v163" xml:space="preserve">
         <source>Purple</source>
+        <target>بنفش</target>
         <note>VoiceOver label for the purple color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Red.v163" xml:space="preserve">
         <source>Red</source>
+        <target>قرمز</target>
         <note>VoiceOver label for the red color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Yellow.v163" xml:space="preserve">
         <source>Yellow</source>
+        <target>زرد</target>
         <note>VoiceOver label for the yellow color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteConfirmation.ConfirmButton.v163" xml:space="preserve">
         <source>Delete</source>
+        <target>حذف</target>
         <note>Button in the confirmation dialogue that deletes the tab group and closes its tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroup.v163" xml:space="preserve">
         <source>Delete</source>
+        <target>حذف</target>
         <note>Item in tab group management menu. Destructive action that deletes the tab group and closes its tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupMessage.v163" xml:space="preserve">
         <source>This closes all tabs (%@) in the group and permanently deletes the group.</source>
+        <target>این کار همهٔ زبانه‌های گروه (%@) را می‌بندد و گروه را برای همیشه حذف می‌کند.</target>
         <note>Message of the dialogue window to confirm deleting a tab group. %@ is the number of tabs that will be closed when the group is deleted; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupTitle.v163" xml:space="preserve">
         <source>Delete “%@”?</source>
+        <target>«%@» حذف شود؟</target>
         <note>Title of the dialogue window to confirm deleting a tab group. %@ is the name of the tab group as defined by the user.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeselectAll.v163" xml:space="preserve">
         <source>Deselect All</source>
+        <target>لغو انتخاب همه</target>
         <note>Tab selection mode - Button that clears the current tab selection.</note>
       </trans-unit>
       <trans-unit id="TabGroups.EditGroup.v163" xml:space="preserve">
         <source>Edit</source>
+        <target>ویرایش</target>
         <note>Quick action in tab group management menu. Opens the tab group editing panel.</note>
       </trans-unit>
       <trans-unit id="TabGroups.EditTabGroupTitle.v163" xml:space="preserve">
         <source>Edit Tab Group</source>
+        <target>ویرایش گروه زبانه</target>
         <note>Title of the panel for editing an existing tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.GroupName.v163" xml:space="preserve">
         <source>Group Name</source>
+        <target>نام گروه</target>
         <note>Placeholder for the required name field in the new or edit tab group panel.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.ArtPalette.v163" xml:space="preserve">
         <source>Art Palette</source>
+        <target>جعبه‌رنگ نقاشی</target>
         <note>VoiceOver label for the artist’s paint palette icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bed.v163" xml:space="preserve">
         <source>Bed</source>
+        <target>تخت‌خواب</target>
         <note>VoiceOver label for the bed icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bolt.v163" xml:space="preserve">
         <source>Lightning Bolt</source>
+        <target>آذرخش</target>
         <note>VoiceOver label for the lightning bolt icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Book.v163" xml:space="preserve">
         <source>Book</source>
+        <target>کتاب</target>
         <note>VoiceOver label for the book icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Briefcase.v163" xml:space="preserve">
         <source>Briefcase</source>
+        <target>کیف دستی</target>
         <note>VoiceOver label for the briefcase icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Car.v163" xml:space="preserve">
         <source>Car</source>
+        <target>خودرو</target>
         <note>VoiceOver label for the car icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Cart.v163" xml:space="preserve">
         <source>Cart</source>
+        <target>سبد خرید</target>
         <note>VoiceOver label for the shopping cart icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Chart.v163" xml:space="preserve">
         <source>Bar chart</source>
+        <target>نمودار میله‌ای</target>
         <note>VoiceOver label for the bar chart icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Cloud.v163" xml:space="preserve">
@@ -9952,50 +10003,62 @@ Sent from %2$@ 🦊 %3$@</source>
       </trans-unit>
       <trans-unit id="TabGroups.SelectAll.v163" xml:space="preserve">
         <source>Select All</source>
+        <target>انتخاب همه</target>
         <note>Tab selection mode - Button that selects all the tabs in the current group (or in the list of ungrouped tabs).</note>
       </trans-unit>
       <trans-unit id="TabGroups.SelectTabs.v163" xml:space="preserve">
         <source>Select Tabs</source>
+        <target>انتخاب زبانه‌ها</target>
         <note>Item in tab group management menu. Switches the interface to tab selection mode (tapping a tab marks it as selected instead of opening it). Batch actions (like Close or Move) can then be applied to selected tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SelectTabsPrompt.v163" xml:space="preserve">
         <source>Select Tabs</source>
+        <target>انتخاب زبانه‌ها</target>
         <note>Tab selection mode - Label of the selection button when it is disabled because no tabs have been selected yet, so no batch actions can be performed.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SelectedTabsTitle.v163" xml:space="preserve">
         <source>Selected Tabs (%@)</source>
+        <target>زبانه‌های انتخاب‌شده (%@)</target>
         <note>Tab selection mode - Title of the panel containing selected tabs. %@ is the number of selected tabs; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ShareGroup.v163" xml:space="preserve">
         <source>Share Group</source>
+        <target>هم‌رسانی گروه</target>
         <note>Item in tab group management menu. Allows user to share links to all tabs in the current tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ShowSelections.v163" xml:space="preserve">
         <source>Show Selections (%@)</source>
+        <target>نمایش انتخاب‌ها (%@)</target>
         <note>Button that opens a panel containing the selected tabs. %@ is the number of selected tabs; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SwitchTabGroups.v163" xml:space="preserve">
         <source>Switch Tab Groups</source>
+        <target>جابه‌جایی میان گروه‌های زبانه</target>
         <note>Toolbar menu item. Opens a secondary menu that allows the user to quickly navigate and switch between tab groups.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Ungroup.v163" xml:space="preserve">
         <source>Ungroup</source>
+        <target>لغو گروه‌بندی</target>
         <note>Item in the tab group management menu. Deletes a tab group but keeps its tabs open.</note>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupConfirmation.ConfirmButton.v163" xml:space="preserve">
         <source>Ungroup</source>
+        <target>لغو گروه‌بندی</target>
         <note>Button in the confirmation dialogue that removes the tab group and keeps its tabs open.</note>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupMessage.v163" xml:space="preserve">
         <source>This keeps all tabs (%@) open, but permanently deletes the group.</source>
+        <target>این کار همهٔ زبانه‌ها (%@) را باز نگه می‌دارد، اما گروه را برای همیشه حذف می‌کند.</target>
         <note>Message of the dialogue window to confirm deleting a tab group while keeping its tabs open. %@ is the number of tabs that will remain open after the group is removed; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupTitle.v163" xml:space="preserve">
         <source>Ungroup “%@”?</source>
+        <target>گروه‌بندی «%@» لغو شود؟</target>
         <note>Title of the dialogue window to confirm deleting a tab group while keeping its tabs open. %@ is the name of the group as defined by the user.</note>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupedTabsTitle.v163" xml:space="preserve">
         <source>All Tabs (%@)</source>
+        <target>همهٔ زبانه‌ها (%@)</target>
         <note>Name of the ungrouped tab list. %@ is the formatted number of ungrouped tabs and can be 0, 1, or more. The wording must work for every count.</note>
       </trans-unit>
     </body>
@@ -10707,14 +10770,17 @@ Sent from %2$@ 🦊 %3$@</source>
     <body>
       <trans-unit id="Wallpapers.AddPhoto.A11yLabel.v162" xml:space="preserve">
         <source>Add an image</source>
+        <target>افزودن تصویر</target>
         <note>Wallpaper settings: Accessibility label of the navigation bar button that lets the user pick an image from their library to use as a custom wallpaper.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.DeleteCustomWallpaper.v162" xml:space="preserve">
         <source>Delete</source>
+        <target>حذف</target>
         <note>Wallpaper settings: Title of the context menu action shown when long pressing the custom photo wallpaper. Deletes the photo and resets the wallpaper to none.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.Editor.Confirm.A11yLabel.v162" xml:space="preserve">
         <source>Set Wallpaper</source>
+        <target>تنظیم پس‌زمینه</target>
         <note>Custom wallpaper editor: Accessibility label of the checkmark button that confirms the positioned photo as the wallpaper.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.EngagementSheet.Button.v161" xml:space="preserve">
@@ -10729,10 +10795,12 @@ Sent from %2$@ 🦊 %3$@</source>
       </trans-unit>
       <trans-unit id="Wallpapers.PhotoLoadError.Message.v162" xml:space="preserve">
         <source>Try using a different image.</source>
+        <target>از تصویر دیگری استفاده کنید.</target>
         <note>Custom wallpaper: Message of the alert shown when the image picked from the library can't be loaded.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.PhotoLoadError.Title.v162" xml:space="preserve">
         <source>Couldn’t Load Image</source>
+        <target>بارگذاری تصویر ممکن نشد</target>
         <note>Custom wallpaper: Title of the alert shown when the image picked from the library can't be loaded.</note>
       </trans-unit>
     </body>
