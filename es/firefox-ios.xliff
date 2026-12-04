@@ -150,10 +150,12 @@
       </trans-unit>
       <trans-unit id="Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162" xml:space="preserve">
         <source>Delete</source>
+        <target>Eliminar</target>
         <note>Primary button in the Data Management confirmation dialog. Tapping it deletes the selected browsing data.</note>
       </trans-unit>
       <trans-unit id="Settings.DataManagement.SyncedHistoryDeletion.Message.v162" xml:space="preserve">
         <source>This deletes the selected data from this device, including browsing history synced from other devices. It won’t delete data on those devices.</source>
+        <target>Se eliminarán de este dispositivo los datos seleccionados, incluido el historial de navegación sincronizado desde otros dispositivos. No se eliminarán datos en otros dispositivos.</target>
         <note>Message of confirmation dialogue in Data Management. Displayed when browsing history is selected for deletion and the user has a sync account. Explains that selected data is deleted only from the current device and does not impact any other devices connected to the same account.</note>
       </trans-unit>
       <trans-unit id="This action will clear all of your private data, including history from your synced devices." xml:space="preserve">
@@ -375,6 +377,7 @@
       </trans-unit>
       <trans-unit id="LibraryPanel.History.ClearHistorySheet.Title.v162" xml:space="preserve">
         <source>Delete history, cookies, and other browsing data from %@, including history synced with other devices.</source>
+        <target>Borrar el historial, las cookies y otros datos de navegación de %@, incluido el historial sincronizado con otros dispositivos.</target>
         <note>Message of the confirmation dialogue to clear browsing data. Explains what data will be deleted, including history synced with other devices. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="LibraryPanel.History.LastFourWeeksOption.v138" xml:space="preserve">
@@ -2983,6 +2986,7 @@
       </trans-unit>
       <trans-unit id="Settings.TrackingProtection.ProtectionLevel.Footer.Strict.v161" xml:space="preserve">
         <source>If a site isn’t working, open the menu and try turning Enhanced Tracking Protection off.</source>
+        <target>Si un sitio web no funciona, abre el menú y prueba a desactivar la protección mejorada contra el rastreo.</target>
         <note>Footer information for tracker protection level.</note>
       </trans-unit>
       <trans-unit id="Settings.TrackingProtection.ProtectionLevelStandard.Description" xml:space="preserve">
@@ -3514,6 +3518,7 @@
       </trans-unit>
       <trans-unit id="DeleteLoginAlert.DeleteButton.Title.v162" xml:space="preserve">
         <source>Delete</source>
+        <target>Eliminar</target>
         <note>Primary button in the password deletion confirmation dialog. Tapping it deletes the saved password.</note>
       </trans-unit>
       <trans-unit id="DeleteLoginAlert.Message.Local.v122" xml:space="preserve">
@@ -3528,10 +3533,12 @@
       </trans-unit>
       <trans-unit id="DeleteLoginAlert.Message.Synced.v162" xml:space="preserve">
         <source>This will delete the password from %@ on all of your synced devices.</source>
+        <target>La contraseña se eliminará de %@ en todos tus dispositivos sincronizados.</target>
         <note>Message in the password deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the password also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="DeleteLoginAlert.Title.v162" xml:space="preserve">
         <source>Delete Password?</source>
+        <target>¿Eliminar contraseña?</target>
         <note>Title of the confirmation dialog shown when the user deletes a saved password.</note>
       </trans-unit>
       <trans-unit id="DeleteLoginsAlert.Title.v122" xml:space="preserve">
@@ -3812,10 +3819,12 @@
       </trans-unit>
       <trans-unit id="Search.ResultsAbove.A11yAnnouncement.v158" xml:space="preserve">
         <source>Suggestions above: %d</source>
+        <target>Sugerencias anteriores: %d</target>
         <note>When making a new search from the awesome bar, search results appear as the user write new letters in their search. This is the announcement VoiceOver reads to tell the user how many results are available, and that they are located above the address bar. %d is the number of results.</note>
       </trans-unit>
       <trans-unit id="Search.ResultsBelow.A11yAnnouncement.v158" xml:space="preserve">
         <source>Suggestions below: %d</source>
+        <target>Sugerencias a continuación: %d</target>
         <note>When making a new search from the awesome bar, search results appear as the user write new letters in their search. This is the announcement VoiceOver reads to tell the user how many results are available, and that they are located below the address bar. %d is the number of results.</note>
       </trans-unit>
       <trans-unit id="Search.SponsoredSuggestionDescription.v119" xml:space="preserve">
@@ -4056,14 +4065,17 @@ Private Tab</source>
     <body>
       <trans-unit id="CreditCard.Alert.DeleteCard.Button.Title.v162" xml:space="preserve">
         <source>Delete</source>
+        <target>Eliminar</target>
         <note>Primary button in the card deletion confirmation dialog. Tapping it deletes the saved credit card.</note>
       </trans-unit>
       <trans-unit id="CreditCard.Alert.DeleteCard.Message.v162" xml:space="preserve">
         <source>This will delete the card from %@ on all of your synced devices.</source>
+        <target>La tarjeta se eliminará de %@ en todos tus dispositivos sincronizados.</target>
         <note>Message in the card deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the card also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="CreditCard.Alert.DeleteCard.Title.v162" xml:space="preserve">
         <source>Delete Card?</source>
+        <target>¿Eliminar tarjeta?</target>
         <note>Title of the confirmation dialog shown when the user deletes a saved credit card.</note>
       </trans-unit>
       <trans-unit id="CreditCard.SnackBar.CancelRemoveCardButton.v112" xml:space="preserve">
@@ -4115,22 +4127,27 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="Alerts.ConfigurationProfile.Body.v160.1" xml:space="preserve">
         <source>%@ is asking to download a configuration profile. You can review and install it in Settings.</source>
+        <target>%@ solicita descargar un perfil de configuración. Puedes revisarlo e instalarlo en Ajustes.</target>
         <note>Message of dialogue window. Prompts the user to confirm they want to download a configuration profile that can be installed in device settings. %@ is the name/domain of the website initiating the download, for example 'google.com'</note>
       </trans-unit>
       <trans-unit id="Alerts.ConfigurationProfile.BodyDefault.v160.1" xml:space="preserve">
         <source>This site is asking to download a configuration profile. You can review and install it in Settings.</source>
+        <target>Este sitio solicita descargar un perfil de configuración. Puedes revisarlo e instalarlo en Ajustes.</target>
         <note>Message of dialogue window. Prompts the user to confirm they want to download a configuration profile that can be installed in device settings. This variant is displayed when the website initiating the download doesn't have a base domain to display.</note>
       </trans-unit>
       <trans-unit id="Alerts.ConfigurationProfile.Button.Cancel.v160.1" xml:space="preserve">
         <source>Cancel</source>
+        <target>Cancelar</target>
         <note>Secondary Button in dialogue window. If tapped, cancels the download and closes the window.</note>
       </trans-unit>
       <trans-unit id="Alerts.ConfigurationProfile.Button.Continue.v160.1" xml:space="preserve">
         <source>Continue</source>
+        <target>Continuar</target>
         <note>Primary Button in dialogue window. If tapped, confirms the user wants to download the configuration profile and the download starts.</note>
       </trans-unit>
       <trans-unit id="Alerts.ConfigurationProfile.Title.v160.1" xml:space="preserve">
         <source>Download configuration profile?</source>
+        <target>¿Descargar perfil de configuración?</target>
         <note>Title of dialogue window. Prompts the user to confirm they want to download a configuration profile that can be installed in device settings.</note>
       </trans-unit>
       <trans-unit id="Alerts.FeltDeletion.Body.v122" xml:space="preserve">
@@ -4639,46 +4656,57 @@ Private Tab</source>
     <body>
       <trans-unit id="BrowserDataTransfer.ImportFailure.DismissButton.v160" xml:space="preserve">
         <source>Dismiss</source>
+        <target>Cerrar</target>
         <note>Button that dismisses the alert shown when Firefox could not finish importing data from another browser.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.ImportFailure.Message.v160" xml:space="preserve">
         <source>Try again later.</source>
+        <target>Inténtalo de nuevo más tarde.</target>
         <note>Message of the alert shown when Firefox could not finish importing data from another browser.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.ImportFailure.Title.v160" xml:space="preserve">
         <source>Couldn’t Import from %@</source>
+        <target>No se pudo importar desde %@</target>
         <note>Title of the alert shown when Firefox could not finish importing data from another browser. %@ is the name of the other browser, for example Safari. Data imported before the error is kept.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.ImportSuccess.GotItButton.v160" xml:space="preserve">
         <source>Got It</source>
+        <target>Entendido</target>
         <note>Button that dismisses the alert shown after Firefox finishes importing data from another browser.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.ImportSuccess.Message.v160" xml:space="preserve">
         <source>Your imported data is ready to use in %@.</source>
+        <target>Los datos que has importado están listos para usar en %@.</target>
         <note>Message of the alert shown after Firefox finishes importing data from another browser. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.ImportSuccess.Title.v160" xml:space="preserve">
         <source>%@ Import Complete</source>
+        <target>Importación desde %@ completada</target>
         <note>Title of the alert shown after Firefox finishes importing data from another browser. %@ is the name of the other browser, for example Safari.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.ImportedBookmarksFolder.Title.v160" xml:space="preserve">
         <source>Imported %@</source>
+        <target>Importados el %@</target>
         <note>Name of the bookmarks folder that holds bookmarks imported from another browser. %@ is the date when the import happens, formatted for the user’s locale without the time.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.Settings.ExportButton.v160" xml:space="preserve">
         <source>Export to Another Browser</source>
+        <target>Exportar a otro navegador</target>
         <note>On the Data Management screen in Settings, the button that starts sending Firefox bookmarks, history, and reading lists to another browser installed on the device.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.Settings.ImportButton.v160" xml:space="preserve">
         <source>Import from Another Browser</source>
+        <target>Importar desde otro navegador</target>
         <note>On the Data Management screen in Settings, the button that starts importing bookmarks, history, and reading lists from another browser installed on the device into Firefox.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.Settings.SectionTitle.v160" xml:space="preserve">
         <source>Data Import and Export</source>
+        <target>Importación y exportación de datos</target>
         <note>On the Data Management screen in Settings, the header of the section that contains the actions to import data from, or export data to, another browser installed on the device.</note>
       </trans-unit>
       <trans-unit id="BrowserDataTransfer.Settings.SupportedDataFooter.v160" xml:space="preserve">
         <source>Bring bookmarks, history, and reading lists into %1$@, or send your %1$@ data to another browser.</source>
+        <target>Importa marcadores, historial y listas de lectura a %1$@, o envía tus datos de %1$@ a otro navegador.</target>
         <note>On the Data Management screen in Settings, the footer below the import and export buttons explaining which kinds of data can be moved between the app and another browser. %1$@ is the app name (e.g. Firefox), used in both places.</note>
       </trans-unit>
     </body>
@@ -4854,6 +4882,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteButton.v162" xml:space="preserve">
         <source>Delete</source>
+        <target>Eliminar</target>
         <note>Primary button in the address deletion confirmation dialog. Tapping it deletes the saved address.</note>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteMessage.v162" xml:space="preserve">
