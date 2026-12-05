@@ -155,6 +155,7 @@
       </trans-unit>
       <trans-unit id="Settings.DataManagement.SyncedHistoryDeletion.Message.v162" xml:space="preserve">
         <source>This deletes the selected data from this device, including browsing history synced from other devices. It won’t delete data on those devices.</source>
+        <target>Això suprimeix les dades seleccionades d’aquest dispositiu, inclòs l’historial de navegació sincronitzat d’altres dispositius. No se suprimiran les dades dels altres dispositius.</target>
         <note>Message of confirmation dialogue in Data Management. Displayed when browsing history is selected for deletion and the user has a sync account. Explains that selected data is deleted only from the current device and does not impact any other devices connected to the same account.</note>
       </trans-unit>
       <trans-unit id="This action will clear all of your private data, including history from your synced devices." xml:space="preserve">
@@ -376,6 +377,7 @@
       </trans-unit>
       <trans-unit id="LibraryPanel.History.ClearHistorySheet.Title.v162" xml:space="preserve">
         <source>Delete history, cookies, and other browsing data from %@, including history synced with other devices.</source>
+        <target>Suprimeix l’historial, les galetes i altres dades de navegació del %@, inclòs l’historial sincronitzat amb altres dispositius.</target>
         <note>Message of the confirmation dialogue to clear browsing data. Explains what data will be deleted, including history synced with other devices. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="LibraryPanel.History.LastFourWeeksOption.v138" xml:space="preserve">
@@ -3531,10 +3533,12 @@
       </trans-unit>
       <trans-unit id="DeleteLoginAlert.Message.Synced.v162" xml:space="preserve">
         <source>This will delete the password from %@ on all of your synced devices.</source>
+        <target>Això suprimirà la contrasenya del %@ en tots els dispositius sincronitzats.</target>
         <note>Message in the password deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the password also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="DeleteLoginAlert.Title.v162" xml:space="preserve">
         <source>Delete Password?</source>
+        <target>Voleu suprimir la contrasenya?</target>
         <note>Title of the confirmation dialog shown when the user deletes a saved password.</note>
       </trans-unit>
       <trans-unit id="DeleteLoginsAlert.Title.v122" xml:space="preserve">
@@ -4066,10 +4070,12 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="CreditCard.Alert.DeleteCard.Message.v162" xml:space="preserve">
         <source>This will delete the card from %@ on all of your synced devices.</source>
+        <target>Això suprimirà la targeta del %@ en tots els dispositius sincronitzats.</target>
         <note>Message in the card deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the card also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="CreditCard.Alert.DeleteCard.Title.v162" xml:space="preserve">
         <source>Delete Card?</source>
+        <target>Voleu suprimir la targeta?</target>
         <note>Title of the confirmation dialog shown when the user deletes a saved credit card.</note>
       </trans-unit>
       <trans-unit id="CreditCard.SnackBar.CancelRemoveCardButton.v112" xml:space="preserve">
@@ -4881,10 +4887,12 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteMessage.v162" xml:space="preserve">
         <source>This will delete the address from %@ on all of your synced devices.</source>
+        <target>Això suprimirà l’adreça del %@ en tots els dispositius sincronitzats.</target>
         <note>Message in the address deletion confirmation dialog when the user has a sync account. %@ is the app name (e.g. Firefox). Deleting the address also deletes it from the user's synced devices.</note>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.DeleteTitle.v162" xml:space="preserve">
         <source>Delete Address?</source>
+        <target>Voleu suprimir l’adreça?</target>
         <note>Title of the confirmation dialog shown when the user deletes a saved address.</note>
       </trans-unit>
       <trans-unit id="Addresses.EditAddress.Alert.Message.v129" xml:space="preserve">
@@ -8918,6 +8926,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Alert.Body.v162" xml:space="preserve">
         <source>%@ will stop syncing this device with your account. Your browsing data stays on this device.</source>
+        <target>El %@ deixarà de sincronitzar aquest dispositiu amb el vostre compte. Les vostres dades de navegació romandran en aquest dispositiu.</target>
         <note>Body of the disconnect confirmation dialog. Explains that syncing stops but local browsing data is preserved on the device. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Alert.Title.v162" xml:space="preserve">
@@ -9197,6 +9206,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Sync.UpdateBanner.Title.v162" xml:space="preserve">
         <source>Sync Update</source>
+        <target>Actualització de la sincronització</target>
         <note>Title of the dismissible banner above Manage Account &amp; Devices in account settings, announcing that sync choices now apply only to this device.</note>
       </trans-unit>
       <trans-unit id="Settings.TechnicalData.Link.v136" xml:space="preserve">
@@ -9662,18 +9672,22 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupColor.v163" xml:space="preserve">
         <source>Group color</source>
+        <target>Color del grup</target>
         <note>VoiceOver label for the set of tab group color options; only one color can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupIcon.v163" xml:space="preserve">
         <source>Group icon</source>
+        <target>Icona de grup</target>
         <note>VoiceOver label for the set of tab group icon options; only one icon can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupNameRequired.v163" xml:space="preserve">
         <source>Group name required</source>
+        <target>Cal el nom del grup</target>
         <note>VoiceOver label for the tab group name field, not a validation error. The field must be filled in; its typed value is announced separately.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.MenuButton.v163" xml:space="preserve">
         <source>Tab groups menu</source>
+        <target>Menú de grups de pestanyes</target>
         <note>VoiceOver label for the button above the grid of open tabs. Opens a menu for switching between tab groups and ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.NewTabButton.v163" xml:space="preserve">
@@ -9683,6 +9697,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.OptionsButton.v163" xml:space="preserve">
         <source>Tab group options</source>
+        <target>Opcions del grup de pestanyes</target>
         <note>VoiceOver label for the options button above the grid of open tabs. Opens the management menu for the current group or ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Cancel.v163" xml:space="preserve">
@@ -9692,6 +9707,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.CloseAllTabs.v163" xml:space="preserve">
         <source>Close All Tabs (%@)</source>
+        <target>Tanca totes les pestanyes (%@)</target>
         <note>Menu action in the open tabs screen and the browser toolbar. Closes all tabs in the current group, or all ungrouped tabs when viewing that list. %@ is the number of tabs. It can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseSelectionButton.v163" xml:space="preserve">
@@ -9715,6 +9731,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Default.v163" xml:space="preserve">
         <source>Default, no color</source>
+        <target>Per defecte, cap color</target>
         <note>VoiceOver label for the default, no-color option in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Gray.v163" xml:space="preserve">
@@ -9768,6 +9785,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupTitle.v163" xml:space="preserve">
         <source>Delete “%@”?</source>
+        <target>Voleu suprimir «%@»?</target>
         <note>Title of the dialogue window to confirm deleting a tab group. %@ is the name of the tab group as defined by the user.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeselectAll.v163" xml:space="preserve">
@@ -9782,6 +9800,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.EditTabGroupTitle.v163" xml:space="preserve">
         <source>Edit Tab Group</source>
+        <target>Edita el grup de pestanyes</target>
         <note>Title of the panel for editing an existing tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.GroupName.v163" xml:space="preserve">
@@ -9791,10 +9810,12 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.ArtPalette.v163" xml:space="preserve">
         <source>Art Palette</source>
+        <target>Paleta d’artista</target>
         <note>VoiceOver label for the artist’s paint palette icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bed.v163" xml:space="preserve">
         <source>Bed</source>
+        <target>Llit</target>
         <note>VoiceOver label for the bed icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bolt.v163" xml:space="preserve">
@@ -9839,10 +9860,12 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Default.v163" xml:space="preserve">
         <source>Default, tab stack</source>
+        <target>Per defecte, pila de pestanyes</target>
         <note>VoiceOver label for the default tab stack icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Dumbbell.v163" xml:space="preserve">
         <source>Dumbbell</source>
+        <target>Manuella</target>
         <note>VoiceOver label for the dumbbell icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Education.v163" xml:space="preserve">
@@ -9857,6 +9880,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Fire.v163" xml:space="preserve">
         <source>Fire</source>
+        <target>Foc</target>
         <note>VoiceOver label for the fire icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Flower.v163" xml:space="preserve">
@@ -9896,6 +9920,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Lightbulb.v163" xml:space="preserve">
         <source>Lightbulb</source>
+        <target>Bombeta</target>
         <note>VoiceOver label for the lightbulb icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.List.v163" xml:space="preserve">
@@ -9914,6 +9939,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Paw.v163" xml:space="preserve">
         <source>Paw</source>
+        <target>Grapa</target>
         <note>VoiceOver label for the paw icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.People.v163" xml:space="preserve">
@@ -9932,6 +9958,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.PulseLine.v163" xml:space="preserve">
         <source>Pulse Line</source>
+        <target>Línia de pols</target>
         <note>VoiceOver label for the heartbeat line icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Smiley.v163" xml:space="preserve">
@@ -9969,6 +9996,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.MoveTabToNewGroup.v163" xml:space="preserve">
         <source>Move Tab to New Group…</source>
+        <target>Mou la pestanya a un grup nou…</target>
         <note>Tab context menu item. Displayed when no tab groups exist. Opens the panel to create a new group, and moves the tab into it.</note>
       </trans-unit>
       <trans-unit id="TabGroups.MoveTabsToTitle.v163" xml:space="preserve">
@@ -9977,6 +10005,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.MoveToNewTabGroup.v163" xml:space="preserve">
         <source>Move to New Tab Group…</source>
+        <target>Mou a un grup de pestanyes nou…</target>
         <note>Toolbar menu item. Displayed when there are no existing tab groups. Opens the panel to create a new group and moves the current tab into it.</note>
       </trans-unit>
       <trans-unit id="TabGroups.MoveToTabGroup.v163" xml:space="preserve">
@@ -9985,14 +10014,17 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.NewTabGroupMenu.v163" xml:space="preserve">
         <source>New Tab Group…</source>
+        <target>Grup de pestanyes nou…</target>
         <note>Menu item for creating a group as part of another action, such as moving tabs or opening a link. The ellipsis indicates that the user creates the group before the original action is completed.</note>
       </trans-unit>
       <trans-unit id="TabGroups.NewTabGroupSwitcherMenu.v163" xml:space="preserve">
         <source>New Tab Group</source>
+        <target>Grup de pestanyes nou</target>
         <note>Menu item in the tab group switcher that starts creating an empty tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.NewTabGroupTitle.v163" xml:space="preserve">
         <source>New Tab Group</source>
+        <target>Grup de pestanyes nou</target>
         <note>Title of the panel for creating a new tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.OpenInNewTabGroup.v163" xml:space="preserve">
@@ -10714,6 +10746,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="VPN.ProxyLeakGuard.BlockedContentToast.v163" xml:space="preserve">
         <source>VPN Blocked Part of This Page To Protect Your Location</source>
+        <target>La VPN ha blocat una part d’aquesta pàgina per a protegir la vostra ubicació</target>
         <note>Short notification (toast) shown at the bottom of the screen while the VPN is on, when a website tries to use a feature that would connect directly without the VPN, such as video or voice calls, live features, or some sign-in requests. Firefox blocks that part of the page because it could reveal the user’s real location.</note>
       </trans-unit>
       <trans-unit id="VPN.ProxyLeakGuard.LearnMoreButton.v163" xml:space="preserve">
