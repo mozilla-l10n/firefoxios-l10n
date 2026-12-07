@@ -7063,39 +7063,51 @@ Verifica que tu ha scribite le adresse del sito web correctemente e retenta post
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
+        <target>%@ non carga iste pagina perque il pare que le configuration de securitate non concorda con le previe pagina.
+
+Aliquando le sitos web implementa protectiones, pro se mesme e le personas como te, contra interactiones indesirate con altere sitos.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more about Cross Origin Opener Policies (COOP)…</source>
+        <target>Discoperi plus re Cross-Origin-Opener-Policy (COOP)…</target>
         <note>On error page, a link to a support article about Cross Origin Opener Policies (COOP).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and you can’t add an exception to visit it.</source>
+        <target>Iste sito require un connexion secur, e tu non pote adder un exception pro visitar lo.</target>
         <note>On error page, additional message displayed after the main description of the issue when loading the website. Only displayed when the site requires a secure connection (HSTS) and the requirement can't be bypassed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like your username, password, or email.</source>
+        <target>Alcuno que finge de esser le sito poterea tentar de robar cosas como tu nomine de usator, contrasigno, o email.</target>
         <note>On error page, the description shown when a site asks for a username and password over a connection that isn't secure.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ non se fide a %2$@ perque le connexion non es secur. Tenta cambiar le URL a HTTPS.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ non pote crear un connexion secur al servitor %2$@.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
+        <target>Iste sito require un connexion secur, e non permittera un exception.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
         <source>Be careful.
 Something doesn’t look right.</source>
+        <target>Sia attente.
+Alco non appare ben.</target>
         <note>On error page, the title shown when Firefox blocks a website from loading because there may be a security issue with the site, such as a certificate error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
         <source>Try Again</source>
+        <target>Retentar</target>
         <note>On error page, button to try loading the page again.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Wayback.Error.Checking.v155" xml:space="preserve">
@@ -10929,6 +10941,7 @@ Inviate ab %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="VPN.LaunchReconnect.ConnectingLabel.v162" xml:space="preserve">
         <source>Connecting to VPN…</source>
+        <target>Connexion a VPN…</target>
         <note>Shown with a loading spinner over the whole browser when the app opens and the VPN, which was on when the app was last closed, is reconnecting. Browsing is blocked until it finishes.</note>
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.LocationUnavailableBody.v162" xml:space="preserve">
