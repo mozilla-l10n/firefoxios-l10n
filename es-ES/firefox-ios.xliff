@@ -2236,7 +2236,7 @@
       </trans-unit>
       <trans-unit id="SentTab_TabArrivingNotification_WithDevice_title" xml:space="preserve">
         <source>Tab received from %@</source>
-        <target>Se recibió una pestaña desde %@</target>
+        <target>Pestaña recibida de %@</target>
         <note>Title of notification shown when the device is sent one or more tabs from the named device. %@ is the placeholder for the device name. This device name will be localized by that device.</note>
       </trans-unit>
       <trans-unit id="Sepia" xml:space="preserve">
@@ -6881,10 +6881,12 @@ Check your connection settings and try again.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.Description.v158.withURL" xml:space="preserve">
         <source>%1$@ couldn’t connect to %2$@.</source>
+        <target>%1$@ no pudo conectarse a %2$@.</target>
         <note>First sentence of the generic error description when the requested URL is known. %1$@ is the app name and %2$@ is the requested URL.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.Description.v158.withoutURL" xml:space="preserve">
         <source>%1$@ couldn’t reach the requested URL.</source>
+        <target>%1$@ no pudo acceder a la URL solicitada.</target>
         <note>First sentence of the generic error description when the requested URL is not available. %1$@ is the app name.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.TitleLabel.v131" xml:space="preserve">
@@ -6894,6 +6896,7 @@ Check your connection settings and try again.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.TitleLabel.v158" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>Parece que hay un problema con este sitio</target>
         <note>On error page, this is the title for generic error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GoBackButton.v149" xml:space="preserve">
@@ -6968,10 +6971,12 @@ Check your connection settings and try again.</source>
       </trans-unit>
       <trans-unit id="VPN.ErrorPage.Body.v160" xml:space="preserve">
         <source>Try turning off VPN. If the site still won’t load, refresh the page or check your internet connection.</source>
+        <target>Prueba a desactivar la VPN. Si la página sigue sin cargar, actualiza la página o comprueba tu conexión a Internet.</target>
         <note>Body text of the error page shown when a website fails to load while the VPN is on. Suggests turning off the VPN first, then refreshing the page or checking the internet connection if that doesn't help.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorPage.Title.v160" xml:space="preserve">
         <source>This site can’t be reached.</source>
+        <target>No se pudo acceder a este sitio.</target>
         <note>Title of an error page shown when a website fails to load while the VPN is on and the exact cause is unknown. “Can't be reached” means the website couldn't be loaded.</note>
       </trans-unit>
     </body>
@@ -7598,6 +7603,7 @@ Sincronización en todos tus dispositivos</target>
       </trans-unit>
       <trans-unit id="Onboarding.MultiDay.HomeScreenNotificationsPopup.BodyText.v159" xml:space="preserve">
         <source>Stay up to date on %@’s latest news.</source>
+        <target>No te pierdas las últimas novedades de %@.</target>
         <note>Body of the home screen popup requesting permission to send notifications. It emphasizes how notifications keep you updated on news. %@ is a placeholder for the app name (e.g., Firefox).</note>
       </trans-unit>
       <trans-unit id="Onboarding.MultiDay.HomeScreenNotificationsPopup.EnableButtonText.v158" xml:space="preserve">
@@ -7612,23 +7618,28 @@ Sincronización en todos tus dispositivos</target>
       </trans-unit>
       <trans-unit id="Onboarding.MultiDay.HomeScreenNotificationsPopup.Title.v159" xml:space="preserve">
         <source>Get fresh privacy features</source>
+        <target>Descubre las últimas funciones de privacidad</target>
         <note>Title of the home screen popup requesting permission to send notifications. It emphasizes how notifications keep you updated on privacy features.</note>
       </trans-unit>
       <trans-unit id="Onboarding.MultiDay.NotificationCard.AcceptButtonText.v159" xml:space="preserve">
         <source>Enable Notifications</source>
+        <target>Activar notificaciones</target>
         <note>Primary button on the onboarding card requesting permission to send notifications. Tapping this button accepts the permission request.</note>
       </trans-unit>
       <trans-unit id="Onboarding.MultiDay.NotificationCard.BodyText.v159" xml:space="preserve">
         <source>Get %@ protection updates, tips, and your privacy report.</source>
+        <target>Recibe consejos, reportes de privacidad y actualizaciones de protecciones en %@.</target>
         <note>Body of the onboarding card requesting permissions to send notifications, with examples of notifications the user will receive. %@ is the name of the app (e.g., Firefox).</note>
       </trans-unit>
       <trans-unit id="Onboarding.MultiDay.NotificationCard.DeclineButtonText.v159" xml:space="preserve">
         <source>Not Now</source>
+        <target>Ahora no</target>
         <note>Secondary button on the onboarding card requesting permission to send notifications. Tapping this button declines the permission request.
 Secondary button on the onboarding card that prompts users to enable syncing for their account data. Tapping this button dismisses the prompt and closes the card.</note>
       </trans-unit>
       <trans-unit id="Onboarding.MultiDay.NotificationCard.Title.v159" xml:space="preserve">
         <source>Stay in the Loop</source>
+        <target>No te pierdas nada</target>
         <note>Title for the onboarding card requesting permissions to send notifications.  “Stay in the loop” means “Remain informed”.</note>
       </trans-unit>
       <trans-unit id="Onboarding.MultiDay.SyncCard.AcceptButtonText.v159" xml:space="preserve">
