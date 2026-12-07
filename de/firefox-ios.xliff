@@ -6792,12 +6792,14 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
-        <target>Die URL %1$@ für Ihr Mozilla-Konto funktioniert nicht.  Sie können versuchen, sich anzumelden und danach zu %1$@ zurückzukehren.</target>
+        <target>Die für Ihr Mozilla-Konto verwendete URL %1$@ funktioniert nicht.
+
+Versuchen Sie, sich anzumelden und anschließend zu %1$@ zurückzukehren.</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
-        <target>Bei der Anmeldung gibt es ein Problem.</target>
+        <target>Bei der Anmeldung ist offenbar ein Problem aufgetreten</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -6889,7 +6891,9 @@ You can try to sign in and return to %1$@ after.</source>
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
-        <target>%1$@ konnte sich mit %2$@ nicht verbinden. Die Website ist möglicherweise temporär nicht verfügbar, sie wurde auf eine andere Adresse umgezogen oder Ihre Firewall oder Ihr Proxy blockiert die Verbindung.  Überprüfen Sie Ihre Verbindungseinstellungen und versuchen Sie es erneut.</target>
+        <target>%1$@ konnte keine Verbindung zu %2$@ herstellen. Die Website ist möglicherweise vorübergehend nicht erreichbar, wurde an eine andere Adresse verschoben oder die Verbindung wird durch Ihre Firewall oder Ihren Proxy blockiert.
+
+Überprüfen Sie Ihre Verbindungseinstellungen und versuchen Sie es erneut.</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
@@ -6965,7 +6969,9 @@ Check your connection settings and try again.</source>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
-        <target>%@ hat eine leere Seite zurück geschickt.  Überprüfen Sie, ob Sie die Website-Adresse richtig eingegeben haben, und versuchen Sie es in wenigen Augenblicken erneut.</target>
+        <target>%@ hat eine leere Seite zurückgegeben.
+
+Überprüfen Sie, ob Sie die Website-Adresse richtig eingegeben haben, und versuchen Sie es in Kürze erneut.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
@@ -6980,7 +6986,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
-        <target>Weiter zur Website (risikoreich)</target>
+        <target>Website trotzdem aufrufen (riskant)</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
@@ -6995,7 +7001,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ViewCertificateButton.v162" xml:space="preserve">
         <source>View Site Certificate</source>
-        <target>Website-Zertifikat anzeigen</target>
+        <target>Website-Zertifikat ansehen</target>
         <note>On error page, in the 'Advanced' section, a button to display the site's certificate details.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.BadDomain.Description.v162" xml:space="preserve">
@@ -7005,22 +7011,22 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
-        <target>%1$@ vertraut %2$@ nicht, weil es nicht nachweisen konnte, dass es die Transparenzanforderungen öffentlicher Zertifikate erfüllt.</target>
+        <target>%1$@ vertraut %2$@ nicht, da die Einhaltung der öffentlichen Anforderungen an die Zertifikatstransparenz nicht nachgewiesen werden konnte.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.</source>
-        <target>Jemand, der sich als die Website ausgibt, könnte versuchen, Dinge wie Kreditkartendaten, Passwörter oder E-Mails zu stehlen.</target>
+        <target>Jemand könnte sich als diese Website ausgeben und versuchen, Kreditkartendaten, Passwörter oder E-Mails zu stehlen.</target>
         <note>On certificate error page, the description explaining the security risk of visiting the site when the certificate can't be trusted.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
-        <target>Die Uhr Ihres Geräts ist auf %1$@ %2$@ gestellt. Wenn dies richtig ist, liegt das Problem wahrscheinlich bei der Website. Wenn er falsch ist, ändern Sie ihn in den Einstellungen Ihres Geräts.</target>
+        <target>Die Uhr Ihres Geräts zeigt %1$@ am %2$@ an. Wenn diese Angabe stimmt, liegt das Problem wahrscheinlich bei der Website. Andernfalls korrigieren Sie Datum und Uhrzeit in den Einstellungen Ihres Geräts.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
-        <target>%1$@ traut dieser Website nicht, weil der Aussteller des Zertifikats anscheinend mit %2$@ %3$@ abgelaufen ist.</target>
+        <target>%1$@ vertraut dieser Website nicht, da der Aussteller des Zertifikats offenbar am %3$@ um %2$@ abgelaufen ist.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
