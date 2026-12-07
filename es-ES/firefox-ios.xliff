@@ -10601,94 +10601,117 @@ Enviado desde %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="VPN.ErrorBrowsingPopup.Body.v160" xml:space="preserve">
         <source>VPN isn’t working right now. If you continue browsing, your location may be visible.</source>
+        <target>La VPN no está funcionando en este momento. Si sigues navegando, tu ubicación podría quedar expuesta.</target>
         <note>Body text of the popup shown when the VPN stops working while the user is browsing. Warns that if they keep browsing, websites and other third parties may be able to see their location.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorBrowsingPopup.CloseAllTabs.v160" xml:space="preserve">
         <source>Close All Tabs</source>
+        <target>Cerrar todas las pestañas</target>
         <note>Button on the popup shown when the VPN stops working while the user is browsing. Tapping it closes all of the user's open tabs.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorBrowsingPopup.CloseThisTab.v160" xml:space="preserve">
         <source>Close This Tab</source>
+        <target>Cerrar esta pestaña</target>
         <note>Button on the popup shown when the VPN stops working while the user is browsing. Tapping it closes only the tab the user is currently viewing.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorBrowsingPopup.ClosedOneTab.v160" xml:space="preserve">
         <source>Closed 1 Tab</source>
+        <target>Se ha cerrado 1 pestaña</target>
         <note>Confirmation shown after the user closes a single tab from the popup that appears when the VPN stops working while browsing.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorBrowsingPopup.ClosedXTabs.v160" xml:space="preserve">
         <source>Closed %1$@ Tabs</source>
+        <target>Pestañas cerradas: %1$@</target>
         <note>Confirmation shown after the user closes more than one tab from the popup that appears when the VPN stops working while browsing. %1$@ is the number of tabs that were closed (for example, 3).</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorBrowsingPopup.Continue.v160" xml:space="preserve">
         <source>Continue Without VPN</source>
+        <target>Continuar sin VPN</target>
         <note>Button on the popups shown when the VPN stops working while the user is browsing, or when the user runs out of free monthly VPN data. Tapping it closes the popup so the user can keep browsing without the VPN.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorBrowsingPopup.Title.v160" xml:space="preserve">
         <source>Continue Without VPN?</source>
+        <target>¿Continuar navegando sin VPN?</target>
         <note>Title of a popup shown when the VPN stops working while the user is browsing with it on. Asks if the user wants to keep browsing without the VPN.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorConnectingPopup.Body.v160" xml:space="preserve">
         <source>Try again in a few minutes.</source>
+        <target>Inténtalo de nuevo en unos minutos.</target>
         <note>Body text of the popup shown when the app fails to connect to the VPN. “Try again” means try connecting to the VPN again.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorConnectingPopup.CloseButtonText.v160" xml:space="preserve">
         <source>Close</source>
+        <target>Cerrar</target>
         <note>Button on the popup shown when the app fails to connect to the VPN. Tapping it closes the popup.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorConnectingPopup.RetryButtonText.v160" xml:space="preserve">
         <source>Retry</source>
+        <target>Reintentar</target>
         <note>Button on the popup shown when the app fails to connect to the VPN. Tapping it tries to connect to the VPN again.</note>
       </trans-unit>
       <trans-unit id="VPN.ErrorConnectingPopup.Title.v160" xml:space="preserve">
         <source>Couldn’t Connect to VPN</source>
+        <target>No se pudo conectar a la VPN</target>
         <note>Title of a popup shown when the app fails to connect to the VPN.</note>
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.LocationUnavailableBody.v162" xml:space="preserve">
         <source>We’ve switched you to the recommended location.</source>
+        <target>En su lugar, te hemos conectado a la ubicación recomendada.</target>
         <note>Body text of the popup shown when the VPN server the user picked can’t be used right now. Explains that the VPN has connected through the recommended location instead. The recommended location is the one with the fastest connection. “Location” means the VPN server’s location.</note>
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.LocationUnavailableButtonText.v162" xml:space="preserve">
         <source>OK</source>
+        <target>Vale</target>
         <note>Button on the popup shown when the VPN server location the user picked can’t be used right now. Indicates the user understands and acknowledges the location has changed. Tapping it closes the popup.</note>
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.LocationUnavailableTitle.v162" xml:space="preserve">
         <source>Location Unavailable</source>
+        <target>Ubicación no disponible</target>
         <note>Title of the popup shown when the VPN server the user picked can’t be used right now. “Location” means the VPN server’s location.</note>
       </trans-unit>
       <trans-unit id="VPN.ProxyLeakGuard.BlockedContentToast.v163" xml:space="preserve">
         <source>VPN Blocked Part of This Page To Protect Your Location</source>
+        <target>La VPN ha bloqueado parte de esta página para proteger tu ubicación</target>
         <note>Short notification (toast) shown at the bottom of the screen while the VPN is on, when a website tries to use a feature that would connect directly without the VPN, such as video or voice calls, live features, or some sign-in requests. Firefox blocks that part of the page because it could reveal the user’s real location.</note>
       </trans-unit>
       <trans-unit id="VPN.ProxyLeakGuard.LearnMoreButton.v163" xml:space="preserve">
         <source>Learn More</source>
+        <target>Más información</target>
         <note>Button on the short notification (toast) displayed when the VPN is on and Firefox blocks a website feature that would bypass the VPN and could reveal the user’s real location. Tapping it opens a support article explaining why the feature was blocked.</note>
       </trans-unit>
       <trans-unit id="VPN.ReachedDataLimitPopup.AltPopupBody.v160" xml:space="preserve">
         <source>All %1$@ GB of VPN data used. Access resets next month.</source>
+        <target>Has consumido los %1$@ GB de datos de la VPN. El acceso se restablecerá el mes que viene.</target>
         <note>Alternative body text for the popup shown when the user has used all of their free monthly VPN data. Explains that their VPN data resets at the start of next month. %1$@ is the monthly data limit in gigabytes (for example, 5). “GB” stands for gigabytes.</note>
       </trans-unit>
       <trans-unit id="VPN.ReachedDataLimitPopup.Body.v160" xml:space="preserve">
         <source>You’ve used all %1$@ GB of VPN data. VPN is off, so your location may be visible if you keep browsing.</source>
+        <target>Has consumido los %1$@ GB de datos de la VPN. La VPN se ha desactivado, por lo que tu ubicación podría ser visible si sigues navegando.</target>
         <note>Body text of the popup shown when the user has used all of their free monthly VPN data. Explains that the VPN has turned off, so websites may be able to see their location if they keep browsing. %1$@ is the monthly data limit in gigabytes (for example, 5). “GB” stands for gigabytes.</note>
       </trans-unit>
       <trans-unit id="VPN.ReachedDataLimitPopup.CloseAllTabs.v160" xml:space="preserve">
         <source>Close All Tabs</source>
+        <target>Cerrar todas las pestañas</target>
         <note>Button on the popup shown when the user runs out of free monthly VPN data. Tapping it closes all of the user's open tabs.</note>
       </trans-unit>
       <trans-unit id="VPN.ReachedDataLimitPopup.CloseThisTab.v160" xml:space="preserve">
         <source>Close This Tab</source>
+        <target>Cerrar esta pestaña</target>
         <note>Button on the popup shown when the user runs out of free monthly VPN data. Tapping it closes only the tab the user is currently viewing.</note>
       </trans-unit>
       <trans-unit id="VPN.ReachedDataLimitPopup.ClosedOneTab.v160" xml:space="preserve">
         <source>Closed 1 Tab</source>
+        <target>Se ha cerrado 1 pestaña</target>
         <note>Confirmation shown after the user closes a single tab from the popup that appears when they run out of free monthly VPN data.</note>
       </trans-unit>
       <trans-unit id="VPN.ReachedDataLimitPopup.ClosedXTabs.v160" xml:space="preserve">
         <source>Closed %1$@ Tabs</source>
+        <target>Pestañas cerradas: %1$@</target>
         <note>Confirmation shown after the user closes more than one tab from the popup that appears when they run out of free monthly VPN data. %1$@ is the number of tabs that were closed (for example, 3).</note>
       </trans-unit>
       <trans-unit id="VPN.ReachedDataLimitPopup.Title.v160" xml:space="preserve">
         <source>VPN Data Limit Reached</source>
+        <target>Límite de datos VPN alcanzado</target>
         <note>Title of a popup shown when the user has used all of their free monthly VPN data.</note>
       </trans-unit>
     </body>
@@ -10700,30 +10723,37 @@ Enviado desde %2$@ 🦊 %3$@</target>
     <body>
       <trans-unit id="Wallpapers.AddPhoto.A11yLabel.v162" xml:space="preserve">
         <source>Add an image</source>
+        <target>Añadir una imagen</target>
         <note>Wallpaper settings: Accessibility label of the navigation bar button that lets the user pick an image from their library to use as a custom wallpaper.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.DeleteCustomWallpaper.v162" xml:space="preserve">
         <source>Delete</source>
+        <target>Eliminar</target>
         <note>Wallpaper settings: Title of the context menu action shown when long pressing the custom photo wallpaper. Deletes the photo and resets the wallpaper to none.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.Editor.Confirm.A11yLabel.v162" xml:space="preserve">
         <source>Set Wallpaper</source>
+        <target>Establecer fondo de pantalla</target>
         <note>Custom wallpaper editor: Accessibility label of the checkmark button that confirms the positioned photo as the wallpaper.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.EngagementSheet.Button.v161" xml:space="preserve">
         <source>Explore Wallpapers</source>
+        <target>Explorar fondos de pantalla</target>
         <note>New wallpapers bottom banner: Primary button - tapping it opens the wallpaper settings screen.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.EngagementSheet.Title.v161" xml:space="preserve">
         <source>Try New Wallpapers to Make %@ Yours</source>
+        <target>Personaliza %@ con nuevos fondos de pantalla</target>
         <note>New wallpapers bottom banner: Title of the banner announcing new designs so users can personalize their experience. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="Wallpapers.PhotoLoadError.Message.v162" xml:space="preserve">
         <source>Try using a different image.</source>
+        <target>Prueba con otra imagen.</target>
         <note>Custom wallpaper: Message of the alert shown when the image picked from the library can't be loaded.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.PhotoLoadError.Title.v162" xml:space="preserve">
         <source>Couldn’t Load Image</source>
+        <target>No se pudo cargar la imagen</target>
         <note>Custom wallpaper: Title of the alert shown when the image picked from the library can't be loaded.</note>
       </trans-unit>
     </body>
