@@ -6792,10 +6792,14 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
+        <target>Zure Mozilla konturako erabilitako %1$@ URLa ez dabil.
+
+Saioa hasten eta gero %1$@ helbidera itzultzen saia zaitezke.</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
+        <target>Badirudi saioa hasteko arazo bat dagoela</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -6880,16 +6884,21 @@ You can try to sign in and return to %1$@ after.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.ErrorCodeLabel.v162" xml:space="preserve">
         <source>Error code: %@</source>
+        <target>Errore-kodea: %@</target>
         <note>On error page, the label for the error code. %@ is the error code (e.g. SSL_ERROR_BAD_CERT_DOMAIN).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.Description.v162" xml:space="preserve">
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
+        <target>%1$@(e)k ezin izan du %2$@ helbidera konektatu. Baliteke gunea behin-behinean erabilgaitz egotea, beste helbide batera aldatu izana, edo suebakiak zein proxyak konexioa blokeatzen egotea.
+
+Egiaztatu zure konexio-ezarpenak eta saiatu berriro.</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>Badirudi gune honek arazo bat duela</target>
         <note>On error page, the title for a generic error when loading a webpage.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.Description.v134" xml:space="preserve">
@@ -6933,14 +6942,17 @@ Egiaztatu zure konexio-ezarpenak eta saiatu berriro.</target>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GoBackButton.v162" xml:space="preserve">
         <source>Go Back (Recommended)</source>
+        <target>Itzuli (gomendatua)</target>
         <note>On error page, button that takes the user back to the previous page. Displayed when Firefox stops a page from loading because of suspicious elements and displays an error page instead. This is the recommended action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.Description.v162" xml:space="preserve">
         <source>Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.</source>
+        <target>Saiatu beste gailu batekin konektatzen. Egiaztatu zure modem edo routerra. Deskonektatu eta konektatu berriro Wi-Fi sarera.</target>
         <note>On error page, troubleshooting suggestions shown when websites can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with your internet connection</source>
+        <target>Badirudi zure Interneterako konexioak arazoren bat duela</target>
         <note>On error page, title shown when the requested website can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternetConnection.Description.v131" xml:space="preserve">
@@ -6957,34 +6969,44 @@ Egiaztatu zure konexio-ezarpenak eta saiatu berriro.</target>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
+        <target>%@ helbideak orri hutsa itzuli du.
+
+Egiaztatu webgunearen helbidea ondo idatzi duzula eta saiatu berriro geroago.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>Badirudi gune honek arazo bat duela</target>
         <note>On error page, title shown when a site sends back an empty page.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more…</source>
+        <target>Argibide gehiago…</target>
         <note>On error page, in the expanded 'Advanced' section, a link to a support article about the error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
+        <target>Jarraitu gunera (arriskutsua)</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
         <source>This site doesn’t allow connections that aren’t secure.</source>
+        <target>Gune honek ez ditu onartzen seguruak ez diren konexioak.</target>
         <note>On error page, summary of the issue displayed under the 'Advanced' title.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.TitleLabel.v162" xml:space="preserve">
         <source>Advanced</source>
+        <target>Aurreratua</target>
         <note>On error page, title of the section that shows more details about the error and additional advanced options for the user. Tapping it expands the section.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ViewCertificateButton.v162" xml:space="preserve">
         <source>View Site Certificate</source>
+        <target>Ikusi gunearen ziurtagiria</target>
         <note>On error page, in the 'Advanced' section, a button to display the site's certificate details.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.BadDomain.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.</source>
+        <target>Gunea izateko itxurak egiten dabilen norbait zure informazio pertsonala lapurtzen saia liteke. Zure konexio-ezarpenak ere gaizki konfiguratuta egon litezke.</target>
         <note>On certificate error page, displayed when the site's certificate doesn't match the site's address.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
