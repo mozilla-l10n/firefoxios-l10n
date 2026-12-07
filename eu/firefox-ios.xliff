@@ -7056,32 +7056,41 @@ Egiaztatu webgunearen helbidea ondo idatzi duzula eta saiatu berriro geroago.</t
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Gune hau ez dago ondo konfiguratuta. Agian norbaitek ikusi ahal izango du %@ bisitatzen zabiltzala.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
+        <target>%@(e)k ez du orri hau kargatu badirudielako segurtasun-konfigurazioa ez datorrela aurreko orriarekin bat.
+
+Batzuetan, webguneek babesak konfiguratzen dituzte bai beraientzat bai zu bezalako jendearentzat, beste gune batzuekin nahi ez diren interakzioak saihesteko.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more about Cross Origin Opener Policies (COOP)…</source>
+        <target>Cross Origin Opener Policies (COOP) politikari buruzko argibide gehiago…</target>
         <note>On error page, a link to a support article about Cross Origin Opener Policies (COOP).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and you can’t add an exception to visit it.</source>
+        <target>Gune honek konexio segurua eskatzen du eta ezin duzu bisitatzeko salbuespenik gehitu.</target>
         <note>On error page, additional message displayed after the main description of the issue when loading the website. Only displayed when the site requires a secure connection (HSTS) and the requirement can't be bypassed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like your username, password, or email.</source>
+        <target>Gunearen itxurak egiten dituen norbait saia liteke lapurtzen zure erabiltzaile-izena, pasahitza edo posta elektronikoko mezuak.</target>
         <note>On error page, the description shown when a site asks for a username and password over a connection that isn't secure.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ ez da %2$@ guneaz fio bere konexioa ez delako segurua. Saiatu URLa HTTPSra aldatzen.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@(e)k ezin du konexio segurua sortu %2$@ helbideko zerbitzariarekin.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
