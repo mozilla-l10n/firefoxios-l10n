@@ -7022,10 +7022,12 @@ Přepruwujće, hač sće adresu websydła korektnje zapodał a spytajće za mał
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@ tutomu sydłu njedowěrja, dokelž so zda, zo wudawar certifikata jo %2$@ dnja %3$@ spadnył.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>Pak sydło njeje prawje konfigurowane abo časnik wašeho grata je na wopačny datum abo čas nastajeny.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
@@ -7049,6 +7051,7 @@ Přepruwujće, hač sće adresu websydła korektnje zapodał a spytajće za mał
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Tute sydło prawje konfigurowane njeje. Něchtó móhł snano widźeć, zo %@ wopytujeće.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
@@ -7074,10 +7077,12 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ %2$@ njedowěrja, dokelž zwisk wěsty njeje. Spytajće URL do HTTPS změnić.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ njemóže wěsty zwisk ze serwerom na %2$@ nawjazać.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
