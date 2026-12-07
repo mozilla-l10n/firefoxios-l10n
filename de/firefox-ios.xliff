@@ -7031,17 +7031,17 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
-        <target>Entweder ist die Website nicht richtig eingerichtet oder die Uhr Ihres Geräts ist auf das Datum/die Uhrzeit eingestellt.</target>
+        <target>Entweder ist die Website nicht richtig eingerichtet oder Datum bzw. Uhrzeit Ihres Geräts sind falsch eingestellt.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
         <source>The owner of %@ hasn’t set it up properly and a secure connection can’t be created.</source>
-        <target>Der Besitzer von %@ hat es nicht korrekt eingerichtet und daher kann keine sichere Verbindung erstellt werden.</target>
+        <target>Der Besitzer von %@ hat es nicht korrekt eingerichtet und eine sichere Verbindung kann nicht erstellt werden.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate is invalid. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
-        <target>Möglicherweise müssen Sie sich bei Ihrem WLAN-Netzwerk anmelden oder Ihre VPN-Einstellungen überprüfen. Falls Sie ein Firmennetzwerk verwenden, hat Ihr Support-Team möglicherweise weitere Informationen.</target>
+        <target>Eventuell müssen Sie sich bei Ihrem WLAN anmelden oder Ihre VPN-Einstellungen überprüfen. Wenn Sie ein Firmennetzwerk nutzen, kann Ihnen Ihr Support-Team möglicherweise weiterhelfen.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
@@ -7051,19 +7051,21 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.</source>
-        <target>%1$@ traut dieser Website nicht, weil es so aussieht, als wäre das angegebene Zertifikat nicht bis %2$@ auf %3$@ gültig.</target>
+        <target>%1$@ vertraut dieser Website nicht, da das bereitgestellte Zertifikat offenbar erst am %3$@ um %2$@ gültig wird.</target>
         <note>On certificate error page, in the 'Advanced' section, explains that Firefox doesn't trust the site because of the date mismatch between the device and the certificate (certificate validity start date appears to be in the future). %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate becomes valid.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
-        <target>Diese Website ist nicht korrekt eingerichtet. Jemand kann möglicherweise sehen, dass Sie %@ besuchen.</target>
+        <target>Diese Website ist nicht richtig konfiguriert. Dritte könnten möglicherweise erkennen, dass Sie %@ besuchen.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
-        <target>%@ hat diese Seite nicht geladen, da die Sicherheitseinstellungen anscheinend nicht mit der vorherigen Seite übereinstimmen.  Manchmal schützen Websites sich und Menschen wie Sie vor unerwünschten Interaktionen mit anderen Websites.</target>
+        <target>%@ hat diese Seite nicht geladen, weil ihre Sicherheitseinstellungen offenbar nicht mit denen der vorherigen Seite übereinstimmen.
+
+Manche Websites richten Schutzmaßnahmen ein, um sich und Personen wie Sie vor unerwünschten Interaktionen mit anderen Websites zu schützen.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
@@ -7083,23 +7085,24 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
-        <target>%1$@ vertraut %2$@ nicht, weil die Verbindung nicht sicher ist. Versuchen Sie, die URL auf HTTPS zu ändern.</target>
+        <target>%1$@ vertraut %2$@ nicht, da die Verbindung unsicher ist. Ändern Sie die URL versuchsweise auf HTTPS.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
-        <target>%1$@ kann keine sichere Verbindung zum Server auf %2$@ herstellen.</target>
+        <target>%1$@ kann keine sichere Verbindung mit dem Server unter %2$@ herstellen.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
-        <target>Diese Website erfordert eine sichere Verbindung und erlaubt keine Ausnahme.</target>
+        <target>Diese Website setzt eine sichere Verbindung voraus und lässt keine Ausnahme zu.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
         <source>Be careful.
 Something doesn’t look right.</source>
-        <target>Seien Sie vorsichtig. Irgendetwas sieht nicht aus.</target>
+        <target>Vorsicht.
+Etwas stimmt hier nicht.</target>
         <note>On error page, the title shown when Firefox blocks a website from loading because there may be a security issue with the site, such as a certificate error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
