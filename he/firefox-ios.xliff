@@ -6789,10 +6789,14 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
+        <target>הכתובת %1$@ שבה נעשה שימוש עבור חשבון ה־Mozilla שלך אינה עובדת.
+
+באפשרותך לנסות להתחבר ולחזור ל־%1$@ לאחר מכן.</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
+        <target>נראה שיש בעיה בהתחברות</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -6877,16 +6881,21 @@ You can try to sign in and return to %1$@ after.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.ErrorCodeLabel.v162" xml:space="preserve">
         <source>Error code: %@</source>
+        <target>קוד שגיאה: %@</target>
         <note>On error page, the label for the error code. %@ is the error code (e.g. SSL_ERROR_BAD_CERT_DOMAIN).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.Description.v162" xml:space="preserve">
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
+        <target>‏%1$@ לא הצליח להתחבר אל %2$@. ייתכן שהאתר אינו זמין באופן זמני, ייתכן שהוא עבר לכתובת אחרת, או שחומת האש או השרת המתווך שלך חוסמים את החיבור.
+
+נא לבדוק את הגדרות החיבור שלך ולנסות שוב.</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>נראה שיש בעיה באתר הזה</target>
         <note>On error page, the title for a generic error when loading a webpage.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.Description.v134" xml:space="preserve">
@@ -6930,14 +6939,17 @@ Check your connection settings and try again.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GoBackButton.v162" xml:space="preserve">
         <source>Go Back (Recommended)</source>
+        <target>חזרה (מומלץ)</target>
         <note>On error page, button that takes the user back to the previous page. Displayed when Firefox stops a page from loading because of suspicious elements and displays an error page instead. This is the recommended action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.Description.v162" xml:space="preserve">
         <source>Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.</source>
+        <target>נא לנסות להתחבר במכשיר אחר, לבדוק את המודם או הנתב שלך, ולהתנתק ולהתחבר מחדש ל־Wi-Fi.</target>
         <note>On error page, troubleshooting suggestions shown when websites can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with your internet connection</source>
+        <target>נראה שיש בעיה בחיבור האינטרנט שלך</target>
         <note>On error page, title shown when the requested website can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternetConnection.Description.v131" xml:space="preserve">
@@ -6954,38 +6966,49 @@ Check your connection settings and try again.</source>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
+        <target>‏%@ שלח בחזרה עמוד ריק.
+
+נא לוודא שהקלדת את כתובת האתר בצורה נכונה ולנסות שוב בעוד מספר רגעים.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>נראה שיש בעיה באתר הזה</target>
         <note>On error page, title shown when a site sends back an empty page.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more…</source>
+        <target>מידע נוסף…</target>
         <note>On error page, in the expanded 'Advanced' section, a link to a support article about the error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
+        <target>המשך לאתר (מסוכן)</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
         <source>This site doesn’t allow connections that aren’t secure.</source>
+        <target>אתר זה אינו מאפשר חיבורים שאינם מאובטחים.</target>
         <note>On error page, summary of the issue displayed under the 'Advanced' title.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.TitleLabel.v162" xml:space="preserve">
         <source>Advanced</source>
+        <target>מתקדם</target>
         <note>On error page, title of the section that shows more details about the error and additional advanced options for the user. Tapping it expands the section.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ViewCertificateButton.v162" xml:space="preserve">
         <source>View Site Certificate</source>
+        <target>הצגת אישור האתר</target>
         <note>On error page, in the 'Advanced' section, a button to display the site's certificate details.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.BadDomain.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.</source>
+        <target>מישהו שמתחזה לאתר יכול לנסות לגנוב את המידע האישי שלך. ייתכן גם שהגדרות החיבור שלך מוגדרות בצורה שגויה.</target>
         <note>On certificate error page, displayed when the site's certificate doesn't match the site's address.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
+        <target>‏%1$@ לא נותן אמון ב־%2$@ מכיוון שהוא לא הוכיח שהוא עומד בדרישות השקיפות של אישורים ציבוריים.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
