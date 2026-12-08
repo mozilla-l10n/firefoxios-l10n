@@ -4542,7 +4542,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="Bookmarks.Menu.EditBookmarkChangeLocationLabel.v154" xml:space="preserve">
         <source>Change Location</source>
-        <target>Zmeniť lokalitu</target>
+        <target>Zmeniť umiestnenie</target>
         <note>Link that expands the collapsed Location summary into the full folder picker in the New/Edit Folder screen.</note>
       </trans-unit>
       <trans-unit id="Bookmarks.Menu.EditBookmarkDesktopBookmarksLabel.v136" xml:space="preserve">
@@ -6531,7 +6531,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="MainMenu.ToolsSection.AccessibilityLabels.SummarizePage.v142" xml:space="preserve">
         <source>Summarize Page</source>
-        <target>Vytvor súhrn stránky</target>
+        <target>Vytvoriť súhrn stránky</target>
         <note>On the main menu, the accessibility label for the action that will summarize the content of the webpage.</note>
       </trans-unit>
       <trans-unit id="MainMenu.ToolsSection.AccessibilityLabels.SwitchToDesktopSite.v132" xml:space="preserve">
@@ -6611,7 +6611,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="MainMenu.ToolsSection.SummarizePage.Title.v142" xml:space="preserve">
         <source>Summarize Page</source>
-        <target>Vytvor súhrn stránky</target>
+        <target>Vytvoriť súhrn stránky</target>
         <note>On the main menu, the title for the action that will summarize the content of the webpage.</note>
       </trans-unit>
       <trans-unit id="MainMenu.ToolsSection.SwitchToDesktopSite.Title.v131" xml:space="preserve">
@@ -7030,10 +7030,12 @@ Skontrolujte, či ste správne zadali adresu webovej stránky a skúste to znova
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>Buď stránka nie je správne nakonfigurovaná, alebo má vaše zariadenie nesprávne nastavený dátum či čas.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
         <source>The owner of %@ hasn’t set it up properly and a secure connection can’t be created.</source>
+        <target>Vlastník webu %@ ho nenastavil správne, preto nemožno vytvoriť zabezpečené pripojenie.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate is invalid. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
@@ -7042,6 +7044,7 @@ Skontrolujte, či ste správne zadali adresu webovej stránky a skúste to znova
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
+        <target>%1$@ nedôveruje tejto stránke, pretože nájdený certifikát nie je platný pre %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains why Firefox stopped the page from loading. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
@@ -7050,6 +7053,7 @@ Skontrolujte, či ste správne zadali adresu webovej stránky a skúste to znova
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Táto stránka nie je správne nakonfigurovaná. Niekto by mohol vidieť, že navštevujete %@.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
@@ -8459,7 +8463,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
     <body>
       <trans-unit id="ReaderModeBar.SummarizeButtonAccessibilityLabel.v150" xml:space="preserve">
         <source>Summarize Page</source>
-        <target>Vytvor súhrn stránky</target>
+        <target>Vytvoriť súhrn stránky</target>
         <note>Accessibility label for the summarize button in the reader mode bar view</note>
       </trans-unit>
     </body>
