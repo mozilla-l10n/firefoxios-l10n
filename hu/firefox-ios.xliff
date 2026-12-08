@@ -7084,23 +7084,29 @@ A webhelyek néha védelmet állítanak be saját maguk és az Önhöz hasonló 
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>A %1$@ szerint a(z) %2$@ webhely nem megbízható, mert a kapcsolat nem biztonságos. Próbálja HTTPS-re módosítani a webcímet.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>A %1$@ nem tud biztonságos kapcsolatot létesíteni a(z) %2$@ kiszolgálójával.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
+        <target>Ez a webhely biztonságos kapcsolatot igényel, és nem engedélyezi, hogy kivételt adjon hozzá.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
         <source>Be careful.
 Something doesn’t look right.</source>
+        <target>Legyen óvatos.
+Úgy tűnik, hogy valami nincs rendben.</target>
         <note>On error page, the title shown when Firefox blocks a website from loading because there may be a security issue with the site, such as a certificate error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
         <source>Try Again</source>
+        <target>Újrapróbálkozás</target>
         <note>On error page, button to try loading the page again.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Wayback.Error.Checking.v155" xml:space="preserve">
@@ -10934,6 +10940,7 @@ A %2$@ból 🦊 küldve. %3$@</target>
       </trans-unit>
       <trans-unit id="VPN.LaunchReconnect.ConnectingLabel.v162" xml:space="preserve">
         <source>Connecting to VPN…</source>
+        <target>Kapcsolódás a VPN-hez…</target>
         <note>Shown with a loading spinner over the whole browser when the app opens and the VPN, which was on when the app was last closed, is reconnecting. Browsing is blocked until it finishes.</note>
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.LocationUnavailableBody.v162" xml:space="preserve">
