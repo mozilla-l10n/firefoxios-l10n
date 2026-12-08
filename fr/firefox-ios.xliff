@@ -6792,12 +6792,14 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
-        <target>L’URL %1$@ utilisée pour votre compte Mozilla ne fonctionne pas.  Vous pourrez essayer de vous connecter et de revenir à %1$@ plus tard.</target>
+        <target>L’adresse web %1$@ utilisée pour votre compte Mozilla ne fonctionne pas.
+
+Vous pouvez essayer de vous connecter, puis revenir sur %1$@.</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
-        <target>Il semblerait qu’il y ait un problème lors de la connexion</target>
+        <target>Un problème semble empêcher la connexion</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -6889,7 +6891,9 @@ You can try to sign in and return to %1$@ after.</source>
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
-        <target>%1$@ n’a pas pu se connecter à %2$@. Le site est peut-être temporairement indisponible, a peut-être été déplacé à une autre adresse, ou votre pare-feu ou proxy bloque la connexion.  Vérifiez vos paramètres de connexion puis réessayez.</target>
+        <target>%1$@ n’a pas pu se connecter à %2$@. Le site est peut-être temporairement inaccessible, a changé d’adresse, ou la connexion est bloquée par votre pare-feu ou votre proxy.
+
+Vérifiez vos paramètres de connexion et réessayez.</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
@@ -6965,7 +6969,9 @@ Vérifiez vos paramètres de connexion et réessayez.</target>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
-        <target>%@ a renvoyé une page vide.  Vérifiez que vous avez correctement saisi l’adresse du site web et réessayez dans quelques instants.</target>
+        <target>%@ a renvoyé une page vide.
+
+Vérifiez que vous avez correctement saisi l’adresse du site web et réessayez dans quelques instants.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
@@ -6980,7 +6986,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
-        <target>Continuer vers le site (risqué)</target>
+        <target>Poursuivre vers le site (risqué)</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
@@ -7005,7 +7011,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
-        <target>%1$@ ne fait pas confiance à %2$@, car cette méthode ne peut pas prouver qu’elle répond aux exigences de transparence des certificats publics.</target>
+        <target>%1$@ ne fait pas confiance à %2$@, car il n’a pas pu prouver qu’il répond aux exigences de transparence des certificats publics.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
