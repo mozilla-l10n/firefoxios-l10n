@@ -6793,10 +6793,14 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
+        <target>URL %1$@, kótaryž se za wašo konto Mozilla wužywa, njefunkcioněrujo.
+
+Móžośo wopytowaś, se pśizjawiś a se pón k %1$@ wrośiś.</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
+        <target>Zda se, až dajo problem z pśizjawjenim</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -7018,14 +7022,17 @@ Pśeglědujśo, lěc sćo adresu websedła korektnje zapódał a wopytajśo za m
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
+        <target>Zeger wašogo rěda jo na %1$@ %2$@ nastajony. Jolic to jo pšawe, problem nejskerjej na sedle lažy. Jolic to jo wopacne, změńśo to w nastajenjach swójogo rěda.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@ toś tomu sedłoju njedowěrja, dokulaž se zda, až wudawaŕ certifikata jo %2$@ dnja %3$@ spadnuł.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>Pak sedło njejo pšawje konfigurěrowane pak zeger wašogo rěda jo na wopacny datum abo cas nastajony.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
@@ -7035,6 +7042,7 @@ Pśeglědujśo, lěc sćo adresu websedła korektnje zapódał a wopytajśo za m
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>Musyśo se snaź pla swójeje WLAN-seśi pśizjawiś abo swóje VPN-nastajenja pśeglědowaś. Jolic sćo w seśi pśedewześa, mógł waš pódpěrowański team wěcej informacijow měś.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
