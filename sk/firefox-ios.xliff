@@ -192,7 +192,7 @@
       </trans-unit>
       <trans-unit id="Offline Website Data" xml:space="preserve">
         <source>Offline Website Data</source>
-        <target>Stránky v režime offline</target>
+        <target>Údaje stránok v režime offline</target>
         <note>Settings item for clearing website data</note>
       </trans-unit>
       <trans-unit id="Saved Logins" xml:space="preserve">
@@ -531,7 +531,7 @@
       </trans-unit>
       <trans-unit id="Added page to Reading List" xml:space="preserve">
         <source>Added page to Reading List</source>
-        <target>Stránka bola pridaná zo Zoznamu na prečítanie</target>
+        <target>Stránka bola pridaná do Zoznamu na prečítanie</target>
         <note>Accessibility message e.g. spoken by VoiceOver after the current page gets added to the Reading List using the Reader View button, e.g. by long-pressing it or by its accessibility custom action.</note>
       </trans-unit>
       <trans-unit id="Address and Search" xml:space="preserve">
@@ -7089,6 +7089,7 @@ Something doesn’t look right.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
         <source>Try Again</source>
+        <target>Skúsiť znova</target>
         <note>On error page, button to try loading the page again.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Wayback.Error.Checking.v155" xml:space="preserve">
@@ -9331,7 +9332,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Summarize.FooterTitle.v142" xml:space="preserve">
         <source>Provides access to summarize pages.</source>
-        <target>Poskytuje prístup k súhrnným stránkam.</target>
+        <target>Poskytuje prístup k vytváraniu súhrnov stránok.</target>
         <note>This is the footer text for the setting that toggles the Summarize feature under the Summarize settings section.</note>
       </trans-unit>
       <trans-unit id="Settings.Summarize.GesturesSection.FooterTitle.v142" xml:space="preserve">
@@ -9842,54 +9843,67 @@ Odoslané z %2$@u 🦊 %3$@</target>
     <body>
       <trans-unit id="TabGroups.Accessibility.DoneButton.v163" xml:space="preserve">
         <source>Done</source>
+        <target>Hotovo</target>
         <note>VoiceOver label for a checkmark button. It returns to browsing from the open tabs screen, finishes tab selection, closes the selected tabs panel, or saves changes in the tab group editor.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupColor.v163" xml:space="preserve">
         <source>Group color</source>
+        <target>Farba skupiny</target>
         <note>VoiceOver label for the set of tab group color options; only one color can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupIcon.v163" xml:space="preserve">
         <source>Group icon</source>
+        <target>Ikona skupiny</target>
         <note>VoiceOver label for the set of tab group icon options; only one icon can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupNameRequired.v163" xml:space="preserve">
         <source>Group name required</source>
+        <target>Názov skupiny je povinný</target>
         <note>VoiceOver label for the tab group name field, not a validation error. The field must be filled in; its typed value is announced separately.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.MenuButton.v163" xml:space="preserve">
         <source>Tab groups menu</source>
+        <target>Ponuka skupín kariet</target>
         <note>VoiceOver label for the button above the grid of open tabs. Opens a menu for switching between tab groups and ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.NewTabButton.v163" xml:space="preserve">
         <source>New tab</source>
+        <target>Nová karta</target>
         <note>VoiceOver label for the plus button in the toolbar below the grid of open tabs. Opens a new tab.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.OptionsButton.v163" xml:space="preserve">
         <source>Tab group options</source>
+        <target>Nastavenia skupiny kariet</target>
         <note>VoiceOver label for the options button above the grid of open tabs. Opens the management menu for the current group or ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Cancel.v163" xml:space="preserve">
         <source>Cancel</source>
+        <target>Zrušiť</target>
         <note>Button that cancels deleting or ungrouping a tab group and dismisses the dialogue window.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseAllTabs.v163" xml:space="preserve">
         <source>Close All Tabs (%@)</source>
+        <target>Zavrieť všetky karty (%@)</target>
         <note>Menu action in the open tabs screen and the browser toolbar. Closes all tabs in the current group, or all ungrouped tabs when viewing that list. %@ is the number of tabs. It can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseSelectionButton.v163" xml:space="preserve">
         <source>Close</source>
+        <target>Zavrieť</target>
         <note>Tab selection mode. Button that opens a menu with an action to close all selected tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseTabsOlderThan.v163" xml:space="preserve">
         <source>Close Tabs Older Than…</source>
+        <target>Zavrieť karty staršie ako…</target>
         <note>Item in the tab group management menu. Opens a secondary menu to close tabs older than a given time. Time options such as “1 Day Ago” are separate menu items.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Blue.v163" xml:space="preserve">
         <source>Blue</source>
+        <target>Modrá</target>
         <note>VoiceOver label for the blue color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Cyan.v163" xml:space="preserve">
         <source>Cyan</source>
+        <target>Tyrkysová</target>
         <note>VoiceOver label for the cyan color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Default.v163" xml:space="preserve">
@@ -9898,82 +9912,102 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Gray.v163" xml:space="preserve">
         <source>Gray</source>
+        <target>Sivá</target>
         <note>VoiceOver label for the gray color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Green.v163" xml:space="preserve">
         <source>Green</source>
+        <target>Zelená</target>
         <note>VoiceOver label for the green color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Orange.v163" xml:space="preserve">
         <source>Orange</source>
+        <target>Oranžová</target>
         <note>VoiceOver label for the orange color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Pink.v163" xml:space="preserve">
         <source>Pink</source>
+        <target>Ružová</target>
         <note>VoiceOver label for the pink color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Purple.v163" xml:space="preserve">
         <source>Purple</source>
+        <target>Fialová</target>
         <note>VoiceOver label for the purple color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Red.v163" xml:space="preserve">
         <source>Red</source>
+        <target>Červená</target>
         <note>VoiceOver label for the red color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Yellow.v163" xml:space="preserve">
         <source>Yellow</source>
+        <target>Žltá</target>
         <note>VoiceOver label for the yellow color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteConfirmation.ConfirmButton.v163" xml:space="preserve">
         <source>Delete</source>
+        <target>Odstrániť</target>
         <note>Button in the confirmation dialogue that deletes the tab group and closes its tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroup.v163" xml:space="preserve">
         <source>Delete</source>
+        <target>Odstrániť</target>
         <note>Item in tab group management menu. Destructive action that deletes the tab group and closes its tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupMessage.v163" xml:space="preserve">
         <source>This closes all tabs (%@) in the group and permanently deletes the group.</source>
+        <target>Zatvoria sa tým všetky karty v skupine (%@) a skupina sa natrvalo odstráni.</target>
         <note>Message of the dialogue window to confirm deleting a tab group. %@ is the number of tabs that will be closed when the group is deleted; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupTitle.v163" xml:space="preserve">
         <source>Delete “%@”?</source>
+        <target>Odstrániť skupinu “%@”?</target>
         <note>Title of the dialogue window to confirm deleting a tab group. %@ is the name of the tab group as defined by the user.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeselectAll.v163" xml:space="preserve">
         <source>Deselect All</source>
+        <target>Zrušiť celý výber</target>
         <note>Tab selection mode - Button that clears the current tab selection.</note>
       </trans-unit>
       <trans-unit id="TabGroups.EditGroup.v163" xml:space="preserve">
         <source>Edit</source>
+        <target>Upraviť</target>
         <note>Quick action in tab group management menu. Opens the tab group editing panel.</note>
       </trans-unit>
       <trans-unit id="TabGroups.EditTabGroupTitle.v163" xml:space="preserve">
         <source>Edit Tab Group</source>
+        <target>Úprava skupiny kariet</target>
         <note>Title of the panel for editing an existing tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.GroupName.v163" xml:space="preserve">
         <source>Group Name</source>
+        <target>Názov skupiny</target>
         <note>Placeholder for the required name field in the new or edit tab group panel.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.ArtPalette.v163" xml:space="preserve">
         <source>Art Palette</source>
+        <target>Maliarska paleta</target>
         <note>VoiceOver label for the artist’s paint palette icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bed.v163" xml:space="preserve">
         <source>Bed</source>
+        <target>Posteľ</target>
         <note>VoiceOver label for the bed icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bolt.v163" xml:space="preserve">
         <source>Lightning Bolt</source>
+        <target>Blesk</target>
         <note>VoiceOver label for the lightning bolt icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Book.v163" xml:space="preserve">
         <source>Book</source>
+        <target>Knižka</target>
         <note>VoiceOver label for the book icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Briefcase.v163" xml:space="preserve">
         <source>Briefcase</source>
+        <target>Kufrík</target>
         <note>VoiceOver label for the briefcase icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Car.v163" xml:space="preserve">
@@ -10683,7 +10717,7 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="Translations.Sheet.TranslateTo.AccessibilityLabel.v145" xml:space="preserve">
         <source>Translate To %@</source>
-        <target>Preložené do jazyka %@</target>
+        <target>Preložiť do jazyka %@</target>
         <note>This is the accessibility label for the cell that allows users to select what language they want to translate the page to, as part of the bottom sheet view for the translations feature. %@ is the language selected (e.g. English).</note>
       </trans-unit>
       <trans-unit id="Translations.Sheet.TranslateToLabel.v145" xml:space="preserve">
@@ -10905,14 +10939,17 @@ Odoslané z %2$@u 🦊 %3$@</target>
     <body>
       <trans-unit id="Wallpapers.AddPhoto.A11yLabel.v162" xml:space="preserve">
         <source>Add an image</source>
+        <target>Pridať obrázok</target>
         <note>Wallpaper settings: Accessibility label of the navigation bar button that lets the user pick an image from their library to use as a custom wallpaper.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.DeleteCustomWallpaper.v162" xml:space="preserve">
         <source>Delete</source>
+        <target>Odstrániť</target>
         <note>Wallpaper settings: Title of the context menu action shown when long pressing the custom photo wallpaper. Deletes the photo and resets the wallpaper to none.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.Editor.Confirm.A11yLabel.v162" xml:space="preserve">
         <source>Set Wallpaper</source>
+        <target>Nastaviť ako tapetu</target>
         <note>Custom wallpaper editor: Accessibility label of the checkmark button that confirms the positioned photo as the wallpaper.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.EngagementSheet.Button.v161" xml:space="preserve">
@@ -10927,10 +10964,12 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="Wallpapers.PhotoLoadError.Message.v162" xml:space="preserve">
         <source>Try using a different image.</source>
+        <target>Vyberte si iný obrázok.</target>
         <note>Custom wallpaper: Message of the alert shown when the image picked from the library can't be loaded.</note>
       </trans-unit>
       <trans-unit id="Wallpapers.PhotoLoadError.Title.v162" xml:space="preserve">
         <source>Couldn’t Load Image</source>
+        <target>Obrázok sa nepodarilo načítať</target>
         <note>Custom wallpaper: Title of the alert shown when the image picked from the library can't be loaded.</note>
       </trans-unit>
     </body>
