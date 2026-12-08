@@ -7057,12 +7057,16 @@ Pśeglědujśo, lěc sćo adresu websedła korektnje zapódał a wopytajśo za m
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Toś to sedło njejo pšawje konfigurěrowane. Něchten mógł snaź wiźeś, až se k %@ woglědujośo.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
+        <target>%@ njejo toś ten bok zacytał, dokulaž se zda, až wěstotna konfiguracija pjerwjejšnemu bokoju njewótpowědujo.
+
+Wótergi websedła šćitne napšawy konfigurěruju, aby sebje a luźi kaž wy pśed njewitanymi interakcijami z drugimi rědami šćitali.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
@@ -7082,10 +7086,12 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ %2$@ njedowěrja, dokulaž zwisk njejo wěsty. Wopytajśo URL do HTTPS změniś.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ njamóžo wěsty zwisk ze serwerom na %2$@ nawězaś.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
