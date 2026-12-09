@@ -6792,10 +6792,14 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
+        <target>您的 Mozilla 帳號所使用的網址 %1$@ 無法正常運作。
+
+您可以嘗試登入，之後再返回 %1$@。</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
+        <target>登入可能遇到問題</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -6880,16 +6884,21 @@ You can try to sign in and return to %1$@ after.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.ErrorCodeLabel.v162" xml:space="preserve">
         <source>Error code: %@</source>
+        <target>錯誤碼：%@</target>
         <note>On error page, the label for the error code. %@ is the error code (e.g. SSL_ERROR_BAD_CERT_DOMAIN).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.Description.v162" xml:space="preserve">
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
+        <target>%1$@ 無法連線至 %2$@。可能是網站暫時無法使用、已移動至其他網址，或您的防火牆或 Proxy 伺服器封鎖了連線。
+
+請檢查連線設定，然後再試一次。</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>此網站可能有點問題</target>
         <note>On error page, the title for a generic error when loading a webpage.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.Description.v134" xml:space="preserve">
@@ -6933,14 +6942,17 @@ Check your connection settings and try again.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GoBackButton.v162" xml:space="preserve">
         <source>Go Back (Recommended)</source>
+        <target>返回上一頁（建議）</target>
         <note>On error page, button that takes the user back to the previous page. Displayed when Firefox stops a page from loading because of suspicious elements and displays an error page instead. This is the recommended action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.Description.v162" xml:space="preserve">
         <source>Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.</source>
+        <target>您可以試著連線到其他裝置、檢查您的數據機或路由器，或將 Wi-Fi 斷線重連。</target>
         <note>On error page, troubleshooting suggestions shown when websites can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with your internet connection</source>
+        <target>您的網路連線可能有點問題</target>
         <note>On error page, title shown when the requested website can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternetConnection.Description.v131" xml:space="preserve">
@@ -6957,46 +6969,59 @@ Check your connection settings and try again.</source>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
+        <target>%@ 送出了空白頁面。
+
+請檢查您輸入的網址是否正確，並稍後再試。</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>此網站可能有點問題</target>
         <note>On error page, title shown when a site sends back an empty page.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more…</source>
+        <target>更多資訊…</target>
         <note>On error page, in the expanded 'Advanced' section, a link to a support article about the error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
+        <target>繼續前往網站（有風險）</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
         <source>This site doesn’t allow connections that aren’t secure.</source>
+        <target>此網站不允許用不安全的方式連線。</target>
         <note>On error page, summary of the issue displayed under the 'Advanced' title.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.TitleLabel.v162" xml:space="preserve">
         <source>Advanced</source>
+        <target>進階</target>
         <note>On error page, title of the section that shows more details about the error and additional advanced options for the user. Tapping it expands the section.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ViewCertificateButton.v162" xml:space="preserve">
         <source>View Site Certificate</source>
+        <target>檢視網站憑證</target>
         <note>On error page, in the 'Advanced' section, a button to display the site's certificate details.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.BadDomain.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.</source>
+        <target>可能是其他假扮為該網站的有心人，正嘗試偷走您的個人資料；也有可能是您的連線設定不正確。</target>
         <note>On certificate error page, displayed when the site's certificate doesn't match the site's address.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
+        <target>由於 %2$@ 提供的憑證不符合公開憑證透明度要求，%1$@ 無法信任該網域。</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.</source>
+        <target>其他假扮為該網站的有心人，可透過此方式嘗試偷走您的信用卡資訊、密碼、信箱等資料。</target>
         <note>On certificate error page, the description explaining the security risk of visiting the site when the certificate can't be trusted.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
+        <target>您裝置的時間目前設為 %2$@ %1$@。如果此時間正確，問題可能出在網站；如果不正確，請到裝置設定調整。</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
