@@ -7021,17 +7021,17 @@ Vérifiez que vous avez correctement saisi l’adresse du site web et réessayez
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
-        <target>L’horloge de votre appareil est réglée sur %1$@ %2$@. Dans ce cas, le problème vient probablement du site. Si c’est le cas, modifiez-le dans les paramètres de votre appareil.</target>
+        <target>L’horloge de votre appareil indique %1$@ %2$@. Si cette date et cette heure sont correctes, le problème vient probablement du site. Sinon, corrigez-les dans les paramètres de votre appareil.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
-        <target>%1$@ ne fait pas confiance à ce site, car il semble que l’autorité de délivrance du certificat a expiré à %2$@ %3$@.</target>
+        <target>%1$@ ne fait pas confiance à ce site, car l’autorité ayant émis le certificat semble avoir expiré à %2$@ le %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
-        <target>Soit le site n’est pas configuré correctement, soit l’horloge de votre appareil est mal réglée.</target>
+        <target>Le site est peut-être mal configuré, ou la date et l’heure de votre appareil sont incorrectes.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
@@ -7041,22 +7041,22 @@ Vérifiez que vous avez correctement saisi l’adresse du site web et réessayez
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
-        <target>Vous devrez peut-être vous connecter à votre réseau Wi-Fi ou vérifier vos paramètres VPN. Si vous utilisez un réseau d’entreprise, votre équipe d’assistance pourrait avoir plus d’informations.</target>
+        <target>Vous devrez peut-être vous connecter à votre réseau Wi-Fi ou vérifier les paramètres de votre VPN. Si vous êtes sur un réseau d’entreprise, votre équipe d’assistance pourra peut-être vous en dire plus.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
-        <target>%1$@ ne fait pas confiance à ce site, car le certificat trouvé n’est pas valide pour %2$@.</target>
+        <target>%1$@ ne fait pas confiance à ce site, car le certificat détecté n’est pas valable pour %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains why Firefox stopped the page from loading. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.</source>
-        <target>%1$@ ne fait pas confiance à ce site, car il semble que le certificat fourni ne soit pas valide jusqu’à %2$@ le %3$@.</target>
+        <target>%1$@ ne fait pas confiance à ce site, car le certificat fourni ne semble être valide qu’à partir de %2$@ le %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains that Firefox doesn't trust the site because of the date mismatch between the device and the certificate (certificate validity start date appears to be in the future). %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate becomes valid.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
-        <target>Ce site n’est pas configuré correctement. Quelqu’un verra peut-être que vous visitez %@.</target>
+        <target>Ce site est mal configuré. Quelqu’un pourrait voir que vous consultez %@.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
