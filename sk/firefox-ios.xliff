@@ -526,7 +526,7 @@
       </trans-unit>
       <trans-unit id="AddPass.Error.Title" xml:space="preserve">
         <source>Failed to Add Pass</source>
-        <target>Pridanie lístku zlyhalo</target>
+        <target>Pridanie lístka zlyhalo</target>
         <note>Title of the 'Add Pass Failed' alert. See https://support.apple.com/HT204003 for context on Wallet.</note>
       </trans-unit>
       <trans-unit id="Added page to Reading List" xml:space="preserve">
@@ -946,7 +946,7 @@
       </trans-unit>
       <trans-unit id="ErrorPages.AdvancedWarning2.Text" xml:space="preserve">
         <source>It may be a misconfiguration or tampering by an attacker. Proceed if you accept the potential risk.</source>
-        <target>Stránka môže byť chybne nakonfigurovaná alebo zneužitá útočníkom. Pokračovanie na stránku predstavuje potencionálne riziko.</target>
+        <target>Môže ísť o nesprávnu konfiguráciu alebo manipuláciu útočníka. Pokračujte, ak akceptujete potenciálne riziko.</target>
         <note>Additional warning text when clicking the Advanced button on error pages</note>
       </trans-unit>
       <trans-unit id="ErrorPages.CertWarning.Description" xml:space="preserve">
@@ -1956,7 +1956,7 @@
       </trans-unit>
       <trans-unit id="ReaderMode.Available.VoiceOverAnnouncement" xml:space="preserve">
         <source>Reader Mode available</source>
-        <target>K dispozícii je Režim Čítačka</target>
+        <target>Zobrazenie Čítačka je k dispozícii</target>
         <note>Accessibility message e.g. spoken by VoiceOver when Reader Mode becomes available.</note>
       </trans-unit>
       <trans-unit id="ReaderModeBar.MarkAsRead.v106" xml:space="preserve">
@@ -2176,7 +2176,7 @@
       </trans-unit>
       <trans-unit id="SendTo.Error.Title" xml:space="preserve">
         <source>The link you are trying to share cannot be shared.</source>
-        <target>Odkaz, ktorý sa pokúšate zdieľať nemôže byť zdieľaný.</target>
+        <target>Odkaz, ktorý sa pokúšate zdieľať, nie je možné zdieľať.</target>
         <note>Title of error prompt displayed when an invalid URL is shared.</note>
       </trans-unit>
       <trans-unit id="SendTo.NavBar.Title" xml:space="preserve">
@@ -2381,7 +2381,7 @@
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Body" xml:space="preserve">
         <source>Firefox will stop syncing with your account, but won’t delete any of your browsing data on this device.</source>
-        <target>Firefox sa už viac nebude synchronizovať s vašim účtom, ale neodstráni z toho zariadenia žiadne z údajov prehliadania.</target>
+        <target>Firefox ukončí synchronizáciu s týmto účtom, ale neodstráni žiadnu históriu prehliadania.</target>
         <note>Body of the alert when prompting the user asking to disconnect.</note>
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Button" xml:space="preserve">
@@ -2921,7 +2921,7 @@
       </trans-unit>
       <trans-unit id="Settings.Tabs.CustomizeTabsSection.Title" xml:space="preserve">
         <source>Customize Tab Tray</source>
-        <target>Prispôsobiť zasobník kariet</target>
+        <target>Prispôsobiť zásobník kariet</target>
         <note>In the settings menu, in the Tabs customization section, this is the title for the Tabs Tray customization section. The tabs tray is accessed from firefox hompage</note>
       </trans-unit>
       <trans-unit id="Settings.Tabs.Title" xml:space="preserve">
@@ -7026,6 +7026,7 @@ Skontrolujte, či ste správne zadali adresu webovej stránky a skúste to znova
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@ tejto stránke nedôveruje, pretože platnosť certifikátu jeho vydavateľa zrejme vypršala %3$@ o %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
@@ -7040,6 +7041,7 @@ Skontrolujte, či ste správne zadali adresu webovej stránky a skúste to znova
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>Možno sa budete musieť prihlásiť do siete Wi‑Fi alebo skontrolovať nastavenia VPN. Ak používate firemnú sieť, ďalšie informácie vám môže poskytnúť tím podpory.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
@@ -7049,6 +7051,7 @@ Skontrolujte, či ste správne zadali adresu webovej stránky a skúste to znova
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.</source>
+        <target>%1$@ tejto stránke nedôveruje, pretože jej certifikát bude zrejme platný až od %2$@ dňa %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains that Firefox doesn't trust the site because of the date mismatch between the device and the certificate (certificate validity start date appears to be in the future). %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate becomes valid.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
@@ -7060,10 +7063,14 @@ Skontrolujte, či ste správne zadali adresu webovej stránky a skúste to znova
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
+        <target>%@ nenačítal túto stránku, pretože jej nastavenia zabezpečenia zrejme nezodpovedajú nastaveniam predchádzajúcej stránky.
+
+Webové stránky niekedy používajú ochranné opatrenia, ktoré ich aj ich návštevníkov chránia pred neželanými interakciami s inými stránkami.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more about Cross Origin Opener Policies (COOP)…</source>
+        <target>Ďalšie informácie o pravidlách Cross-Origin-Opener-Policy (COOP)…</target>
         <note>On error page, a link to a support article about Cross Origin Opener Policies (COOP).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HSTSNotice.v162" xml:space="preserve">
@@ -7078,10 +7085,12 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ nedôveruje lokalite %2$@, pretože pripojenie nie je zabezpečené. Skúste v adrese URL zmeniť protokol na HTTPS.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ nemôže nadviazať zabezpečené pripojenie k serveru na adrese %2$@.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
@@ -9810,7 +9819,7 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="Summarizer.TabSnapshot.Accessibility.Label.v145" xml:space="preserve">
         <source>Drag or tap the web page to close the summary</source>
-        <target>Ak chcete zatvoriť súhrnu potiahnite alebo ťuknite na webovú stránku</target>
+        <target>Ak chcete zatvoriť súhrn, potiahnite alebo ťuknite na webovú stránku</target>
         <note>The a11y label for the web page view that shows on top of the summary view. Tapping or dragging on the view will close the summary page.</note>
       </trans-unit>
       <trans-unit id="Summarizer.ToS.InfoLabel.LearnMoreButton.Label.v143" xml:space="preserve">
@@ -9917,6 +9926,7 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Default.v163" xml:space="preserve">
         <source>Default, no color</source>
+        <target>Predvolená, bez farby</target>
         <note>VoiceOver label for the default, no-color option in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Gray.v163" xml:space="preserve">
@@ -10046,14 +10056,17 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Default.v163" xml:space="preserve">
         <source>Default, tab stack</source>
+        <target>Predvolená, zásobník kariet</target>
         <note>VoiceOver label for the default tab stack icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Dumbbell.v163" xml:space="preserve">
         <source>Dumbbell</source>
+        <target>Činka</target>
         <note>VoiceOver label for the dumbbell icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Education.v163" xml:space="preserve">
         <source>Education</source>
+        <target>Štúdium</target>
         <note>VoiceOver label for the graduation cap icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Field.v163" xml:space="preserve">
@@ -10093,10 +10106,12 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.House.v163" xml:space="preserve">
         <source>House</source>
+        <target>Domček</target>
         <note>VoiceOver label for the house icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Image.v163" xml:space="preserve">
         <source>Image</source>
+        <target>Fotografia</target>
         <note>VoiceOver label for the photograph icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Lightbulb.v163" xml:space="preserve">
@@ -10106,22 +10121,27 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.List.v163" xml:space="preserve">
         <source>Bullet List</source>
+        <target>Odrážkový zoznam</target>
         <note>VoiceOver label for the list icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Map.v163" xml:space="preserve">
         <source>Map</source>
+        <target>Mapa</target>
         <note>VoiceOver label for the map icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.PartyPopper.v163" xml:space="preserve">
         <source>Party Popper</source>
+        <target>Konfety</target>
         <note>VoiceOver label for the party popper icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Paw.v163" xml:space="preserve">
         <source>Paw</source>
+        <target>Labka</target>
         <note>VoiceOver label for the paw icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.People.v163" xml:space="preserve">
         <source>People</source>
+        <target>Osoby</target>
         <note>VoiceOver label for the people icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Plane.v163" xml:space="preserve">
@@ -10136,26 +10156,32 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.PulseLine.v163" xml:space="preserve">
         <source>Pulse Line</source>
+        <target>Pulzová krivka</target>
         <note>VoiceOver label for the heartbeat line icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Smiley.v163" xml:space="preserve">
         <source>Smiley</source>
+        <target>Smajlík</target>
         <note>VoiceOver label for the smiling face icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Sparkles.v163" xml:space="preserve">
         <source>Sparkle</source>
+        <target>Iskra</target>
         <note>VoiceOver label for the sparkles icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Star.v163" xml:space="preserve">
         <source>Star</source>
+        <target>Hviezdička</target>
         <note>VoiceOver label for the star icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Wallet.v163" xml:space="preserve">
         <source>Wallet</source>
+        <target>Peňaženka</target>
         <note>VoiceOver label for the wallet icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ManageTitle.v163" xml:space="preserve">
         <source>Manage “%@”</source>
+        <target>Správa skupiny “%@”</target>
         <note>Heading of the management menu. %@ is the group name entered by the user, or the localized label for the default tab list, such as “All Tabs (20)”.</note>
       </trans-unit>
       <trans-unit id="TabGroups.MoveSelectionButton.v163" xml:space="preserve">
