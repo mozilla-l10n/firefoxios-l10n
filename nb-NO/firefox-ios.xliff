@@ -7021,65 +7021,83 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>Enten er nettstedet ikke riktig konfigurert, eller så er klokken på enheten din stilt inn på feil dato/klokkeslett.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
         <source>The owner of %@ hasn’t set it up properly and a secure connection can’t be created.</source>
+        <target>Eieren av %@ har ikke konfigurert den riktig, og en sikker tilkobling kan ikke opprettes.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate is invalid. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>Du må kanskje logge på Wi-Fi-nettverket ditt eller sjekke VPN-innstillingene dine. Hvis du er på et bedriftsnettverk, kan det hende at brukerstøtteteamet ditt har mer informasjon.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
+        <target>%1$@ stoler ikke på dette nettstedet fordi sertifikatet som ble funnet ikke er gyldig for %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains why Firefox stopped the page from loading. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.</source>
+        <target>%1$@ stoler ikke på dette nettstedet fordi det ser ut til at sertifikatet som er oppgitt ikke er gyldig før %2$@ på %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains that Firefox doesn't trust the site because of the date mismatch between the device and the certificate (certificate validity start date appears to be in the future). %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate becomes valid.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Dette nettstedet er ikke riktig konfigurert. Noen kan kanskje se at du besøker %@.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
+        <target>%@ lastet ikke inn denne siden fordi det ser ut til at sikkerhetskonfigurasjonen ikke samsvarer med den forrige siden.
+
+Noen ganger setter nettsteder opp beskyttelse for seg selv og folk som deg mot uønsket interaksjon med andre nettsteder.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more about Cross Origin Opener Policies (COOP)…</source>
+        <target>Les mer om Cross Origin Opener Policies (COOP)…</target>
         <note>On error page, a link to a support article about Cross Origin Opener Policies (COOP).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and you can’t add an exception to visit it.</source>
+        <target>Dette nettstedet krever en sikker tilkobling, og du kan ikke legge til et unntak for å besøke det.</target>
         <note>On error page, additional message displayed after the main description of the issue when loading the website. Only displayed when the site requires a secure connection (HSTS) and the requirement can't be bypassed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like your username, password, or email.</source>
+        <target>Noen som utgir seg for å være nettstedet kan prøve å stjele ting som brukernavn, passord eller e-postadresse.</target>
         <note>On error page, the description shown when a site asks for a username and password over a connection that isn't secure.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ stoler ikke på %2$@ fordi tilkoblingen ikke er sikker. Prøv å endre URL-en til HTTPS.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ kan ikke opprette en sikker forbindelse til serveren på %2$@.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
+        <target>Dette nettstedet krever en sikker tilkobling og tillater ikke unntak.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
         <source>Be careful.
 Something doesn’t look right.</source>
+        <target>Vær forsiktig.
+Noe ser ikke riktig ut.</target>
         <note>On error page, the title shown when Firefox blocks a website from loading because there may be a security issue with the site, such as a certificate error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
         <source>Try Again</source>
+        <target>Prøv igjen</target>
         <note>On error page, button to try loading the page again.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Wayback.Error.Checking.v155" xml:space="preserve">
@@ -10173,54 +10191,67 @@ Sendt fra %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.MoveTabsToTitle.v163" xml:space="preserve">
         <source>Move Tabs (%@) to…</source>
+        <target>Flytt faner (%@) til…</target>
         <note>Tab selection mode. Heading of the menu for choosing where to move the selected tabs. The menu lists available tab groups and the ungrouped tab list. %@ is the number of selected tabs. It can be 1. Keep the heading short, for example “Destination for tabs (3)…”.</note>
       </trans-unit>
       <trans-unit id="TabGroups.MoveToNewTabGroup.v163" xml:space="preserve">
         <source>Move to New Tab Group…</source>
+        <target>Flytt til ny fanegruppe…</target>
         <note>Toolbar menu item. Displayed when there are no existing tab groups. Opens the panel to create a new group and moves the current tab into it.</note>
       </trans-unit>
       <trans-unit id="TabGroups.MoveToTabGroup.v163" xml:space="preserve">
         <source>Move to Tab Group</source>
+        <target>Flytt til fanegruppe</target>
         <note>Toolbar menu item. Opens a secondary menu that allows the user to move the current tab into another tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.NewTabGroupMenu.v163" xml:space="preserve">
         <source>New Tab Group…</source>
+        <target>Ny fanegruppe…</target>
         <note>Menu item for creating a group as part of another action, such as moving tabs or opening a link. The ellipsis indicates that the user creates the group before the original action is completed.</note>
       </trans-unit>
       <trans-unit id="TabGroups.NewTabGroupSwitcherMenu.v163" xml:space="preserve">
         <source>New Tab Group</source>
+        <target>Ny fanegruppe</target>
         <note>Menu item in the tab group switcher that starts creating an empty tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.NewTabGroupTitle.v163" xml:space="preserve">
         <source>New Tab Group</source>
+        <target>Ny fanegruppe</target>
         <note>Title of the panel for creating a new tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.OpenInNewTabGroup.v163" xml:space="preserve">
         <source>Open in New Tab Group…</source>
+        <target>Åpne i ny fanegruppe…</target>
         <note>Context menu item for a web link. Opens the panel to create a new tab group, then opens the link in a new tab in the newly created group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.OpenInTabGroup.v163" xml:space="preserve">
         <source>Open in Tab Group</source>
+        <target>Åpne i fanegruppe</target>
         <note>Context menu item for a web link. Opens a secondary menu that allows the user to choose the tab group in which to open the link.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SelectAll.v163" xml:space="preserve">
         <source>Select All</source>
+        <target>Velg alle</target>
         <note>Tab selection mode - Button that selects all the tabs in the current group (or in the list of ungrouped tabs).</note>
       </trans-unit>
       <trans-unit id="TabGroups.SelectTabs.v163" xml:space="preserve">
         <source>Select Tabs</source>
+        <target>Velg faner</target>
         <note>Item in tab group management menu. Switches the interface to tab selection mode (tapping a tab marks it as selected instead of opening it). Batch actions (like Close or Move) can then be applied to selected tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SelectTabsPrompt.v163" xml:space="preserve">
         <source>Select Tabs</source>
+        <target>Velg faner</target>
         <note>Tab selection mode - Label of the selection button when it is disabled because no tabs have been selected yet, so no batch actions can be performed.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SelectedTabsTitle.v163" xml:space="preserve">
         <source>Selected Tabs (%@)</source>
+        <target>Valgte faner (%@)</target>
         <note>Tab selection mode - Title of the panel containing selected tabs. %@ is the number of selected tabs; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ShareGroup.v163" xml:space="preserve">
         <source>Share Group</source>
+        <target>Del gruppe</target>
         <note>Item in tab group management menu. Allows user to share links to all tabs in the current tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ShowSelections.v163" xml:space="preserve">
