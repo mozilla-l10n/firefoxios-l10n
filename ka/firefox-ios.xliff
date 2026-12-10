@@ -6831,7 +6831,7 @@ You can try to sign in and return to %1$@ after.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.Description.v149" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.</source>
-        <target>ვიღაც, საიტად ასაღებს თავს და შეიძლება ეცადოს თქვენი პირადი ინფორმაციის მოპარვას. თქვენი კავშირის პარამეტრებიც შესაძლოა, გაუმართავი იყოს.</target>
+        <target>ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი პირადი მონაცემები. ამას გარდა, შესაძლოა, თქვენი კავშირის პარამეტრები იყოს გაუმართავი.</target>
         <note>On certificate error page, this is the description explaining the security risk.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.ErrorCodeLabel.v149" xml:space="preserve">
@@ -6971,34 +6971,44 @@ Check your connection settings and try again.</source>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
+        <target>%@ აბრუნებს ცარიელ გვერდს.
+
+გადაამოწმეთ, საიტის მისამართი მცდარბეჭდილი ხომ არაა და კვლავ სცადეთ ცოტა ხანში.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>როგორც ჩანს, ხარვეზი საიტის მხრიდანაა</target>
         <note>On error page, title shown when a site sends back an empty page.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more…</source>
+        <target>ვრცლად…</target>
         <note>On error page, in the expanded 'Advanced' section, a link to a support article about the error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
+        <target>მაინც გაიხსნას საიტი (სახიფათოა)</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
         <source>This site doesn’t allow connections that aren’t secure.</source>
+        <target>ეს საიტი არ იძლევა დაუცველი კავშირების დამყარების უფლებას.</target>
         <note>On error page, summary of the issue displayed under the 'Advanced' title.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.TitleLabel.v162" xml:space="preserve">
         <source>Advanced</source>
+        <target>დამატებითი</target>
         <note>On error page, title of the section that shows more details about the error and additional advanced options for the user. Tapping it expands the section.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ViewCertificateButton.v162" xml:space="preserve">
         <source>View Site Certificate</source>
+        <target>საიტის სერტიფიკატის ნახვა</target>
         <note>On error page, in the 'Advanced' section, a button to display the site's certificate details.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.BadDomain.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.</source>
+        <target>ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი პირადი მონაცემები. ამას გარდა, შესაძლოა, თქვენი კავშირის პარამეტრები იყოს გაუმართავი.</target>
         <note>On certificate error page, displayed when the site's certificate doesn't match the site's address.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
@@ -7007,6 +7017,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.</source>
+        <target>ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი მონაცემები, როგორიცაა ბარათის ნომრები, პაროლები ან ელფოსტა.</target>
         <note>On certificate error page, the description explaining the security risk of visiting the site when the certificate can't be trusted.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
@@ -7057,6 +7068,7 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like your username, password, or email.</source>
+        <target>ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი მონაცემები, როგორიცაა მომხმარებლის სახელი, პაროლი ან ელფოსტა.</target>
         <note>On error page, the description shown when a site asks for a username and password over a connection that isn't secure.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
