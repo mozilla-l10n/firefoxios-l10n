@@ -7063,7 +7063,9 @@ Vérifiez que vous avez correctement saisi l’adresse du site web et réessayez
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
-        <target>%@ n’a pas chargé cette page, car il semble que la configuration de sécurité ne correspond pas à la page précédente.  Il arrive que les sites web se protègent et protègent les personnes comme vous contre les interactions indésirables avec d’autres sites.</target>
+        <target>%@ n’a pas chargé cette page, car sa configuration de sécurité semble incompatible avec celle de la page précédente.
+
+Certains sites web mettent en place des protections pour se prémunir, ainsi que leurs utilisateurs·trices, contre les interactions indésirables avec d’autres sites.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
@@ -7093,13 +7095,14 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
-        <target>Ce site nécessite une connexion sécurisée et n’autorise pas d’exception.</target>
+        <target>Ce site exige une connexion sécurisée et n’accepte aucune exception.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
         <source>Be careful.
 Something doesn’t look right.</source>
-        <target>Soyez prudent. Quelque chose ne semble pas normal.</target>
+        <target>Faites preuve de prudence.
+Il semble y avoir un problème.</target>
         <note>On error page, the title shown when Firefox blocks a website from loading because there may be a security issue with the site, such as a certificate error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
