@@ -7013,6 +7013,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
+        <target>%1$@ მიიჩნევს, რომ %2$@ არასანდოა, ვინაიდან ვერ ადასტურებს საჯარო სერტიფიკატის გამჭვირვალობის მოთხოვნებთან შესაბამისობას.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
@@ -7022,26 +7023,32 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
+        <target>თქვენი მოწყობილობის საათია %1$@ %2$@. თუ სწორია, ხარვეზი სავარაუდოდ საიტის მხრიდანაა. თუ დრო არეულია, გაასწორეთ თქვენი მოწყობილობის პარამეტრებიდან.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@ არ ენდობა ამ საიტს, ვინაიდან, როგორც ჩანს, სერტიფიკატის გამცემი ვადაგასულია თარიღით %2$@ %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>ან საიტია გაუმართავი, ან თქვენი მოწყობილობის საათზეა არეული თარიღი/დრო.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
         <source>The owner of %@ hasn’t set it up properly and a secure connection can’t be created.</source>
+        <target>%@ არ აქვს მფლობელს სათანადოდ გამართული და ვერ მყარდება დაცული კავშირი.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate is invalid. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>შეიძლება დაგჭირდეთ WiFi ქსელში შესვლა ან VPN-პარამეტრების შემოწმება. თუ დაწესებულების ქსელში იმყოფებით, თქვენი მხარდაჭერის გუნდისგან მიიღებთ დამატებით ინფორმაციას.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
+        <target>%1$@ არ ენდობა ამ საიტს, რადგან მოძიებული სერტიფიკატი არაა მოქმედი მისამართისთვის %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains why Firefox stopped the page from loading. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
