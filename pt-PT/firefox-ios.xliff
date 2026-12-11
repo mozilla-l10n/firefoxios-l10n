@@ -6891,7 +6891,9 @@ Pode tentar iniciar sessão e voltar para %1$@ depois.</target>
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
-        <target>%1$@ não conseguiu ligar-se a %2$@. O site pode estar temporariamente indisponível, pode ter sido movido para um endereço diferente ou a sua firewall ou proxy podem estar a bloquear a ligação.  Verifique as suas definições de ligação e tente novamente.</target>
+        <target>O %1$@ não conseguiu ligar-se a %2$@. O site pode estar temporariamente indisponível, pode ter sido movido para um endereço diferente ou a sua firewall ou proxy podem estar a bloquear a ligação.
+
+Verifique as suas definições de ligação e tente novamente.</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
@@ -6950,7 +6952,7 @@ Verifique as suas definições de ligação e tente novamente.</target>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with your internet connection</source>
-        <target>Parece que existe um problema com a sua ligação à Internet</target>
+        <target>Parece que existe um problema com a sua ligação à internet</target>
         <note>On error page, title shown when the requested website can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternetConnection.Description.v131" xml:space="preserve">
@@ -6967,7 +6969,9 @@ Verifique as suas definições de ligação e tente novamente.</target>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
-        <target>%@ devolveu uma página vazia.  Verifique se escreveu o endereço do site corretamente e tente novamente dentro de alguns momentos.</target>
+        <target>O %@ devolveu uma página vazia.
+
+Verifique se escreveu o endereço do site corretamente e tente novamente dentro de alguns momentos.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
@@ -7007,7 +7011,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
-        <target>%1$@ não confia em %2$@ porque este não conseguiu mostrar que cumpre os requisitos de transparência do certificado público.</target>
+        <target>O %1$@ não confia em %2$@ porque este não conseguiu mostrar que cumpre os requisitos de transparência do certificado público.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
@@ -7022,7 +7026,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
-        <target>%1$@ não confia neste site porque parece que o emissor do certificado expirou em %2$@ %3$@.</target>
+        <target>O %1$@ não confia neste site porque parece que o emissor do certificado expirou em %2$@ %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
