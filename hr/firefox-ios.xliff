@@ -7016,30 +7016,37 @@ Provjeri je li adresa ispravno upisana i pokušaj ponovo za nekoliko trenutaka.<
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.BadDomain.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.</source>
+        <target>Netko tko se pretvara da je ta web-stranica bi mogao ukrasti tvoje osobne podatke. Moguće je i da su tvoje mrežne postavke krivo postavljene.</target>
         <note>On certificate error page, displayed when the site's certificate doesn't match the site's address.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
+        <target>%1$@ ne vjeruje web-stranici %2$@ jer nije mogla dokazati da ispunjava zahtjeve transparentnosti javnog certifikata.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.</source>
+        <target>Netko tko se pretvara da je ta web-stranica bi mogao pokušati ukrasti podatke poput podataka tvoje kreditne kartice, lozinke ili e-mail adrese.</target>
         <note>On certificate error page, the description explaining the security risk of visiting the site when the certificate can't be trusted.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
+        <target>Sat tvoj uređaja je postavljen na %1$@ %2$@. Ako je to točno, problem vjerojatno leži u web-stranici. Ako je krivo, promijeni sat u postavkama uređaja.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@ ne vjeruje ovoj web-stranici jer se čini da je certifikat izdavatelja istekao %2$@ %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>Stranica nije ispravno postavljena ili je sat na tvom uređaju postavljen na krivi datum/vrijeme.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
         <source>The owner of %@ hasn’t set it up properly and a secure connection can’t be created.</source>
+        <target>Vlasnik web-stranice %@ ju nije ispravno postavio te se sigurna veza ne može stvoriti.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate is invalid. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
@@ -7048,6 +7055,7 @@ Provjeri je li adresa ispravno upisana i pokušaj ponovo za nekoliko trenutaka.<
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
+        <target>%1$@ ne vjeruje ovoj web-stranici jer pronađeni certifikat ne važi za %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains why Firefox stopped the page from loading. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
