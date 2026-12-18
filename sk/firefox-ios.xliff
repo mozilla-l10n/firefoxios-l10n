@@ -27,7 +27,7 @@
       </trans-unit>
       <trans-unit id="NSMicrophoneUsageDescription" xml:space="preserve">
         <source>Firefox uses your microphone to record and upload audio.</source>
-        <target>Firefox používa váš mikrofón na nahrávanie zvuku.</target>
+        <target>Firefox používa váš mikrofón na nahrávanie a odosielanie zvuku.</target>
         <note>Privacy - Microphone Usage Description</note>
       </trans-unit>
       <trans-unit id="NSPhotoLibraryAddUsageDescription" xml:space="preserve">
@@ -251,7 +251,7 @@
       </trans-unit>
       <trans-unit id="DefaultBrowserCard.Description" xml:space="preserve">
         <source>Set links from websites, emails, and Messages to open automatically in Firefox.</source>
-        <target>Nastavte si automatické otváranie webových stránok, e‑mailov a správ vo Firefoxe.</target>
+        <target>Nastavte si automatické otváranie odkazov webových stránok, e‑mailov a správ vo Firefoxe.</target>
         <note>Description for small home tab banner that allows the user to switch their default browser to Firefox.</note>
       </trans-unit>
       <trans-unit id="DefaultBrowserCard.NextLevel.Description.v108" xml:space="preserve">
@@ -2381,7 +2381,7 @@
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Body" xml:space="preserve">
         <source>Firefox will stop syncing with your account, but won’t delete any of your browsing data on this device.</source>
-        <target>Firefox ukončí synchronizáciu s týmto účtom, ale neodstráni žiadnu históriu prehliadania.</target>
+        <target>Firefox ukončí synchronizáciu s týmto účtom, ale neodstráni žiadne údaje prehliadania v tomto zariadení.</target>
         <note>Body of the alert when prompting the user asking to disconnect.</note>
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Button" xml:space="preserve">
@@ -5413,7 +5413,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150" xml:space="preserve">
         <source>Strict blocks more trackers by stopping them before a page loads, so you may see a lower tracker count. %@</source>
-        <target>Prísna úroveň blokuje bežné sledovacie prvky ešte pred načítaním stránky, čo vedie k nižšiemu počtu sledovacích prvkov. %@</target>
+        <target>Prísna úroveň blokuje viac sledovacích prvkov tým, že ich zastaví ešte pred načítaním stránky, takže môžete zaznamenať nižší počet sledovacích prvkov. %@</target>
         <note>Text to let users know how strict mode for Tracking Protection work. %@ is a tappable text which contains a link with more information about current Tracking Protection mode. e.g Learn more</note>
       </trans-unit>
       <trans-unit id="Menu.EnhancedTrackingProtection.Details.Verifier.v128" xml:space="preserve">
@@ -6981,10 +6981,12 @@ Skontrolujte, či ste správne zadali adresu webovej stránky a skúste to znova
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.CollapsedValue.v163" xml:space="preserve">
         <source>Collapsed</source>
+        <target>Zbalená</target>
         <note>On error page, VoiceOver accessibility value read for the 'Advanced' section header when the section is collapsed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ExpandedValue.v163" xml:space="preserve">
         <source>Expanded</source>
+        <target>Rozbalená</target>
         <note>On error page, VoiceOver accessibility value read for the 'Advanced' section header when the section is expanded.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.LearnMoreLink.v162" xml:space="preserve">
@@ -7088,7 +7090,7 @@ Webové stránky niekedy používajú ochranné opatrenia, ktoré ich aj ich ná
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like your username, password, or email.</source>
-        <target>Niekto, kto predstiera, že je webom, by sa mohol pokúsiť ukradnúť veci, ako je vaše používateľské meno, heslo alebo e‑mailovú adresu.</target>
+        <target>Niekto, kto predstiera, že je webom, by sa mohol pokúsiť ukradnúť veci, ako je vaše používateľské meno, heslo alebo e‑mailová adresa.</target>
         <note>On error page, the description shown when a site asks for a username and password over a connection that isn't secure.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
@@ -9745,7 +9747,7 @@ Odoslané z %2$@u 🦊 %3$@</target>
     <body>
       <trans-unit id="ContextualHints.Summarize.Description.v142" xml:space="preserve">
         <source>Tap to summarize this page. Touch and hold for Reader View.</source>
-        <target>Ťuknutím zhrniete obsah tejto stránku. Ťuknutím a podržaním zobrazíte zobrazenie Čítačka.</target>
+        <target>Ťuknutím vytvoríte súhrn tejto stránky. Ťuknutím a podržaním zobrazíte zobrazenie Čítačka.</target>
         <note>Contextual hints are little popups that appear for the users informing them of new features. This is the description of one that points the user to the summarize button on the new toolbar layout.</note>
       </trans-unit>
     </body>
@@ -10274,6 +10276,7 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.ShowSelectedTabs.v163" xml:space="preserve">
         <source>Show Selected (%@)</source>
+        <target>Zobraziť označené karty (%@)</target>
         <note>Button that opens a panel containing the selected tabs. %@ is the number of selected tabs; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SwitchTabGroups.v163" xml:space="preserve">
@@ -10303,6 +10306,7 @@ Odoslané z %2$@u 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupedTabsCountTitle.v163" xml:space="preserve">
         <source>Tabs (%@)</source>
+        <target>Karty (%@)</target>
         <note>Name of the ungrouped tab list. %@ is the formatted number of ungrouped tabs and can be 0, 1, or more. The wording must work for every count.</note>
       </trans-unit>
     </body>
