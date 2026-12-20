@@ -6792,10 +6792,14 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
+        <target>L'URL %1$@ utilitzat per al vostre compte de Mozilla no funciona.
+
+Podeu intentar iniciar la sessió i llavors tornar a %1$@.</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
+        <target>Sembla que hi ha un problema per a iniciar la sessió</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -6887,6 +6891,9 @@ You can try to sign in and return to %1$@ after.</source>
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
+        <target>El %1$@ no s'ha pogut connectar a %2$@. Pot ser que el lloc no estigui disponible temporalment, que s’hagi traslladat a una adreça diferent o que el tallafoc o el servidor intermediari estiguin blocant la connexió.
+
+Comproveu els paràmetres de connexió i torneu-ho a provar.</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
@@ -6962,6 +6969,9 @@ Comproveu els paràmetres de connexió i torneu-ho a provar.</target>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
+        <target>%@ ha retornat una pàgina buida.
+
+Comproveu que heu escrit correctament l'adreça del lloc web i torneu-ho a provar d'aquí a uns moments.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
@@ -6971,10 +6981,12 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.CollapsedValue.v163" xml:space="preserve">
         <source>Collapsed</source>
+        <target>Reduït</target>
         <note>On error page, VoiceOver accessibility value read for the 'Advanced' section header when the section is collapsed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ExpandedValue.v163" xml:space="preserve">
         <source>Expanded</source>
+        <target>Ampliat</target>
         <note>On error page, VoiceOver accessibility value read for the 'Advanced' section header when the section is expanded.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.LearnMoreLink.v162" xml:space="preserve">
@@ -6984,6 +6996,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
+        <target>Ves al lloc (arriscat)</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
@@ -7013,18 +7026,22 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.</source>
+        <target>Algú que es faci passar pel lloc podria intentar robar dades com ara la informació de la targeta de crèdit, les contrasenyes o els correus electrònics.</target>
         <note>On certificate error page, the description explaining the security risk of visiting the site when the certificate can't be trusted.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
+        <target>El rellotge del vostre dispositiu indica %1$@ %2$@. Si és correcte, és probable que el problema sigui del lloc. Si incorrecte, canvieu-lo als paràmetres del dispositiu.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@ no confia en aquest lloc perquè sembla que l'emissor del certificat va caducar el %3$@ a les %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>O bé el lloc no està configurat correctament o bé la data i hora del vostre dispositiu són incorrectes.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
@@ -7034,6 +7051,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>Pot ser que hàgiu d'iniciar la sessió a la xarxa Wi-Fi o comprovar la configuració de la VPN. Si esteu en una xarxa corporativa, és possible que l'equip d'assistència tècnica en tingui més informació.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
@@ -7048,12 +7066,16 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Aquest lloc no està configurat correctament. Algú podria veure que esteu visitant %@.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
+        <target>El %@ no ha carregat aquesta pàgina perquè sembla que la configuració de seguretat no coincideix amb la de la pàgina anterior.
+
+De vegades, els llocs web configuren proteccions per a protegir-se a si mateixos, i a persones com vós, d'interaccions no desitjades amb altres llocs.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
@@ -9964,6 +9986,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupMessage.v163" xml:space="preserve">
         <source>This closes all tabs (%@) in the group and permanently deletes the group.</source>
+        <target>Això tanca totes les pestanyes del grup (%@) i suprimeix el grup permanentment.</target>
         <note>Message of the dialogue window to confirm deleting a tab group. %@ is the number of tabs that will be closed when the group is deleted; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupTitle.v163" xml:space="preserve">
@@ -10253,6 +10276,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.ShowSelectedTabs.v163" xml:space="preserve">
         <source>Show Selected (%@)</source>
+        <target>Mostra les seleccionades (%@)</target>
         <note>Button that opens a panel containing the selected tabs. %@ is the number of selected tabs; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SwitchTabGroups.v163" xml:space="preserve">
@@ -10272,6 +10296,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupMessage.v163" xml:space="preserve">
         <source>This keeps all tabs (%@) open, but permanently deletes the group.</source>
+        <target>Això manté obertes totes les pestanyes (%@), però suprimeix el grup permanentment.</target>
         <note>Message of the dialogue window to confirm deleting a tab group while keeping its tabs open. %@ is the number of tabs that will remain open after the group is removed; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupTitle.v163" xml:space="preserve">
@@ -10281,6 +10306,7 @@ Enviat des del %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupedTabsCountTitle.v163" xml:space="preserve">
         <source>Tabs (%@)</source>
+        <target>Pestanyes (%@)</target>
         <note>Name of the ungrouped tab list. %@ is the formatted number of ungrouped tabs and can be 0, 1, or more. The wording must work for every count.</note>
       </trans-unit>
     </body>
