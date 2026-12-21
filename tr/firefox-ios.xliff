@@ -6793,6 +6793,9 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
+        <target>Mozilla hesabınız için kullanılan %1$@ adresi çalışmıyor.
+
+Giriş yaptıktan sonra %1$@ adresine gitmeyi deneyebilirsiniz.</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
@@ -7024,6 +7027,7 @@ Sitenin adresini doğru yazdığınızı kontrol edin ve birkaç dakika sonra ye
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.</source>
+        <target>Birisi bu siteyi taklit ederek kredi kartı bilgileri, parolalar ve e-postalar gibi şeyleri çalmaya çalışabilir.</target>
         <note>On certificate error page, the description explaining the security risk of visiting the site when the certificate can't be trusted.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
@@ -7047,6 +7051,7 @@ Sitenin adresini doğru yazdığınızı kontrol edin ve birkaç dakika sonra ye
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>Kablosuz ağınızda oturum açmanız veya VPN ayarlarınızı kontrol etmeniz gerekebilir. Kurumsal bir ağ kullanıyorsanız destek ekibiniz daha fazla bilgi sağlayabilir.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
@@ -7060,6 +7065,7 @@ Sitenin adresini doğru yazdığınızı kontrol edin ve birkaç dakika sonra ye
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Bu site düzgün şekilde yapılandırılmamış. Birileri %@ sitesini ziyaret ettiğinizi görebilir.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
@@ -7085,6 +7091,7 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>Bağlantı güvenli olmadığı için %1$@ %2$@ adresine güvenmiyor. URL’deki protokolü HTTPS olarak değiştirin.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
