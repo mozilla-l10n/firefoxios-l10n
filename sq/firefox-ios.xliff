@@ -7060,6 +7060,7 @@ Shihni për t’u siguruar se e keni shtypur saktë adresën e sajtit dhe riprov
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Ky sajt s’është ujdisur saktë. Dikush mund të jetë në gjendje të shohë se po vizitoni %@.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
@@ -7084,10 +7085,12 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ s’e beson %2$@, ngaqë lidhja s’është e siguruar. Provoni të ndryshoni URL-në si HTTPS.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ s’mund të krijojë një lidhje të siguruar me shërbyesin te %2$@.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
@@ -9888,6 +9891,7 @@ Dërguar që nga %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.OptionsButton.v163" xml:space="preserve">
         <source>Tab group options</source>
+        <target>Mundësi grupi skedash</target>
         <note>VoiceOver label for the options button above the grid of open tabs. Opens the management menu for the current group or ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Cancel.v163" xml:space="preserve">
@@ -10002,6 +10006,7 @@ Dërguar që nga %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.ArtPalette.v163" xml:space="preserve">
         <source>Art Palette</source>
+        <target>Paletë Piktori</target>
         <note>VoiceOver label for the artist’s paint palette icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bed.v163" xml:space="preserve">
@@ -10031,10 +10036,12 @@ Dërguar që nga %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Cart.v163" xml:space="preserve">
         <source>Cart</source>
+        <target>Shportë</target>
         <note>VoiceOver label for the shopping cart icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Chart.v163" xml:space="preserve">
         <source>Bar chart</source>
+        <target>Grafik me shtylla</target>
         <note>VoiceOver label for the bar chart icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Cloud.v163" xml:space="preserve">
@@ -10049,6 +10056,7 @@ Dërguar që nga %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Default.v163" xml:space="preserve">
         <source>Default, tab stack</source>
+        <target>Parazgjedhje, kapicë skedash</target>
         <note>VoiceOver label for the default tab stack icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Dumbbell.v163" xml:space="preserve">
@@ -10145,10 +10153,12 @@ Dërguar që nga %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.PulseLine.v163" xml:space="preserve">
         <source>Pulse Line</source>
+        <target>Vijë Pulsi</target>
         <note>VoiceOver label for the heartbeat line icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Smiley.v163" xml:space="preserve">
         <source>Smiley</source>
+        <target>Emotikon</target>
         <note>VoiceOver label for the smiling face icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Sparkles.v163" xml:space="preserve">
@@ -10271,10 +10281,12 @@ Dërguar që nga %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupMessage.v163" xml:space="preserve">
         <source>This keeps all tabs (%@) open, but permanently deletes the group.</source>
+        <target>Kjo i mban hapur krejt skedat (%@), por fshin përgjithnjë grupin.</target>
         <note>Message of the dialogue window to confirm deleting a tab group while keeping its tabs open. %@ is the number of tabs that will remain open after the group is removed; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupTitle.v163" xml:space="preserve">
         <source>Ungroup “%@”?</source>
+        <target>Të hiqet grupi “%@”?</target>
         <note>Title of the dialogue window to confirm deleting a tab group while keeping its tabs open. %@ is the name of the group as defined by the user.</note>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupedTabsCountTitle.v163" xml:space="preserve">
