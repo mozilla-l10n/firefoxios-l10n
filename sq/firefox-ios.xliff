@@ -6809,7 +6809,7 @@ Mund të provoni të bëni hyrjen dhe të ktheheni te %1$@ pas kësaj.</target>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedInfo.v149" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
-        <target>%1$@ s’i zë besë këtij sajti, ngaqë dëshmia e gjetur s’është e vlefshme për %2$@.</target>
+        <target>%1$@-i s’i zë besë këtij sajti, ngaqë dëshmia e gjetur s’është e vlefshme për %2$@.</target>
         <note>On certificate error page, this is the advanced information explaining why the certificate is invalid. %1$@ is the app name (e.g. Firefox). %2$@ is the site URL.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedSecurityInfo.v149" xml:space="preserve">
@@ -7021,6 +7021,7 @@ Shihni për t’u siguruar se e keni shtypur saktë adresën e sajtit dhe riprov
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
+        <target>%1$@-i s’i zë besë %2$@, ngaqë s’provoi dot se pajtohet me domosdoshmëri tejdukshmërie dëshmish publike.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
@@ -7030,14 +7031,17 @@ Shihni për t’u siguruar se e keni shtypur saktë adresën e sajtit dhe riprov
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
+        <target>Sahati i pajisjes tuaj është vënë si %1$@ %2$@. Nëse kjo është e saktë, problemi ka gjasa të jetë me sajtin. Nëse është gabim, ndryshojeni te rregullimet e pajisjes tuaj.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@-i s’i zë besë këtij sajti, ngaqë duket se lëshuesi i dëshmisë skadoi më %2$@ %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>Ose sajti s’është ujdisur si duhet, ose sahati i pajisjes tuaj është vënë në datë/kohë të gabuar.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
@@ -7047,15 +7051,17 @@ Shihni për t’u siguruar se e keni shtypur saktë adresën e sajtit dhe riprov
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>Mund t’ju duhet të bëni hyrjen në rrjetin tuaj Wi-Fi, ose të kontrolloni rregullimet tuaja për VPN-në. Nëse gjendeni në një rrjet korporate, ekipi juaj i asistencës mund të ketë më tepër informacion.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
-        <target>%1$@ s’i zë besë këtij sajti, ngaqë dëshmia e gjetur s’është e vlefshme për %2$@.</target>
+        <target>%1$@-i s’i zë besë këtij sajti, ngaqë dëshmia e gjetur s’është e vlefshme për %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains why Firefox stopped the page from loading. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.</source>
+        <target>%1$@-i s’i zë besë këtij sajti, ngaqë duhet se dëshmia e dhënë s’është e vlefshme para %2$@ më %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains that Firefox doesn't trust the site because of the date mismatch between the device and the certificate (certificate validity start date appears to be in the future). %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate becomes valid.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
@@ -7085,7 +7091,7 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
-        <target>%1$@ s’e beson %2$@, ngaqë lidhja s’është e siguruar. Provoni të ndryshoni URL-në si HTTPS.</target>
+        <target>%1$@-i s’i zë besë %2$@, ngaqë lidhja s’është e siguruar. Provoni të ndryshoni URL-në si HTTPS.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
