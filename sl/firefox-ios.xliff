@@ -154,6 +154,7 @@
       </trans-unit>
       <trans-unit id="Settings.DataManagement.SyncedHistoryDeletion.Message.v162" xml:space="preserve">
         <source>This deletes the selected data from this device, including browsing history synced from other devices. It won’t delete data on those devices.</source>
+        <target>S tem boste izbrane podatke izbrisali s te naprave, vključno z zgodovino brskanja, sinhronizirano iz drugih naprav. Na teh napravah podatki ne bodo izbrisani.</target>
         <note>Message of confirmation dialogue in Data Management. Displayed when browsing history is selected for deletion and the user has a sync account. Explains that selected data is deleted only from the current device and does not impact any other devices connected to the same account.</note>
       </trans-unit>
       <trans-unit id="This action will clear all of your private data, including history from your synced devices." xml:space="preserve">
@@ -5513,7 +5514,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="ExternalLink.ExternalSmsLinkConfirmation.v136" xml:space="preserve">
         <source>Open sms in an external application?</source>
-        <target>Želite odpreti zunanjo aplikacijo za sporočila?</target>
+        <target>Želite odpreti sporočilo SMS v zunanji aplikaciji?</target>
         <note>Question shown to user when tapping an SMS link that opens the external app for those.</note>
       </trans-unit>
     </body>
@@ -6006,7 +6007,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="MainMenu.HeaderBanner.Subtitle.v142" xml:space="preserve">
         <source>Takes seconds. Change anytime.</source>
-        <target>Vzame vam sekundo. Kadarkoli lahko spremenite.</target>
+        <target>Vzame le nekaj sekund. Kadarkoli lahko spremenite.</target>
         <note>On the main menu, at the top, subtitle for the banner which suggest user can set Firefox as default browser.</note>
       </trans-unit>
       <trans-unit id="MainMenu.HeaderBanner.Title.v142" xml:space="preserve">
@@ -7005,10 +7006,12 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@ ne zaupa temu spletnemu mestu, ker je videti, da je potrdilo njegovega izdajatelja poteklo %3$@ ob %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>Stran ne deluje pravilno ali pa je napačno nastavljena ura vaše naprave.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
@@ -7018,6 +7021,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>Morda se morate prijaviti v omrežje Wi-Fi ali preveriti nastavitve VPN-ja. Če uporabljate službeno omrežje, vam morda lahko pomaga vaša IT-služba.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
@@ -7062,6 +7066,7 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
+        <target>To spletno mesto zahteva varno povezavo in ne dovoli izjem.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
