@@ -6792,10 +6792,14 @@ Private Tab</source>
         <source>The URL %1$@ used for your Mozilla account isn’t working.
 
 You can try to sign in and return to %1$@ after.</source>
+        <target>URL mà %1$@ sử dụng cho tài khoản Mozilla của bạn đang không hoạt động.
+
+Bạn có thể thử đăng nhập rồi quay lại %1$@ sau.</target>
         <note>On error page, the description shown when a site that uses a Mozilla account for sign in sends a bad request. %1$@ is the address of that site (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
+        <target>Có vẻ như đã xảy ra sự cố khi đăng nhập</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -6880,16 +6884,21 @@ You can try to sign in and return to %1$@ after.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.ErrorCodeLabel.v162" xml:space="preserve">
         <source>Error code: %@</source>
+        <target>Mã lỗi: %@</target>
         <note>On error page, the label for the error code. %@ is the error code (e.g. SSL_ERROR_BAD_CERT_DOMAIN).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.Description.v162" xml:space="preserve">
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
+        <target>%1$@ không thể kết nối tới %2$@. Trang web có thể tạm thời không truy cập được, đã chuyển sang địa chỉ khác, hoặc tường lửa hay proxy của bạn đang chặn kết nối.
+
+Hãy kiểm tra cài đặt kết nối và thử lại.</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>Có vẻ như có vấn đề với trang web này</target>
         <note>On error page, the title for a generic error when loading a webpage.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.Description.v134" xml:space="preserve">
@@ -6933,14 +6942,17 @@ Kiểm tra cài đặt kết nối của bạn và thử lại.</target>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GoBackButton.v162" xml:space="preserve">
         <source>Go Back (Recommended)</source>
+        <target>Quay lại (Khuyến nghị)</target>
         <note>On error page, button that takes the user back to the previous page. Displayed when Firefox stops a page from loading because of suspicious elements and displays an error page instead. This is the recommended action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.Description.v162" xml:space="preserve">
         <source>Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.</source>
+        <target>Hãy thử kết nối trên một thiết bị khác. Kiểm tra modem hoặc bộ định tuyến của bạn. Ngắt kết nối và kết nối lại với Wi-Fi.</target>
         <note>On error page, troubleshooting suggestions shown when websites can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with your internet connection</source>
+        <target>Có vẻ như đã xảy ra sự cố với kết nối Internet của bạn</target>
         <note>On error page, title shown when the requested website can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternetConnection.Description.v131" xml:space="preserve">
@@ -6957,121 +6969,155 @@ Kiểm tra cài đặt kết nối của bạn và thử lại.</target>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
+        <target>%@ đã gửi về một trang trống.
+
+Hãy kiểm tra xem bạn đã nhập đúng địa chỉ trang web chưa và thử lại sau giây lát.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>Có vẻ như có vấn đề với trang web này</target>
         <note>On error page, title shown when a site sends back an empty page.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.CollapsedValue.v163" xml:space="preserve">
         <source>Collapsed</source>
+        <target>Đã thu gọn</target>
         <note>On error page, VoiceOver accessibility value read for the 'Advanced' section header when the section is collapsed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ExpandedValue.v163" xml:space="preserve">
         <source>Expanded</source>
+        <target>Đã mở rộng</target>
         <note>On error page, VoiceOver accessibility value read for the 'Advanced' section header when the section is expanded.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more…</source>
+        <target>Tìm hiểu thêm…</target>
         <note>On error page, in the expanded 'Advanced' section, a link to a support article about the error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
+        <target>Tiếp tục đến trang web (rủi ro)</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
         <source>This site doesn’t allow connections that aren’t secure.</source>
+        <target>Trang web này không cho phép các kết nối không an toàn.</target>
         <note>On error page, summary of the issue displayed under the 'Advanced' title.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.TitleLabel.v162" xml:space="preserve">
         <source>Advanced</source>
+        <target>Nâng cao</target>
         <note>On error page, title of the section that shows more details about the error and additional advanced options for the user. Tapping it expands the section.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ViewCertificateButton.v162" xml:space="preserve">
         <source>View Site Certificate</source>
+        <target>Xem chứng chỉ của trang web</target>
         <note>On error page, in the 'Advanced' section, a button to display the site's certificate details.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.BadDomain.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.</source>
+        <target>Ai đó giả vờ là trang web có thể cố gắng đánh cắp thông tin cá nhân của bạn. Cài đặt kết nối của bạn cũng có thể được thiết lập không chính xác.</target>
         <note>On certificate error page, displayed when the site's certificate doesn't match the site's address.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
+        <target>%1$@ không tin tưởng %2$@ vì trang này không chứng minh được rằng nó đáp ứng các yêu cầu công khai về tính minh bạch của chứng chỉ.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.</source>
+        <target>Kẻ mạo danh trang web này có thể tìm cách đánh cắp những thứ như thông tin thẻ tín dụng, mật khẩu hoặc email.</target>
         <note>On certificate error page, the description explaining the security risk of visiting the site when the certificate can't be trusted.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
+        <target>Đồng hồ trên thiết bị của bạn đang đặt là %1$@ %2$@. Nếu thời gian này đúng, sự cố có thể nằm ở trang web. Nếu sai, hãy thay đổi trong cài đặt thiết bị.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.</source>
+        <target>%1$@ không tin tưởng trang web này vì có vẻ như chứng chỉ của đơn vị cấp đã hết hạn vào lúc %2$@ %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the certificate or its issuer has expired. %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate expired.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162" xml:space="preserve">
         <source>Either the site isn’t set up right or your device’s clock is set to the wrong date/time.</source>
+        <target>Trang web chưa được thiết lập đúng, hoặc đồng hồ trên thiết bị của bạn đang đặt sai ngày/giờ.</target>
         <note>On certificate error page, displayed when it seems like the certificate's issuer has expired, but it could be due to the device not being set to the correct time or date.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
         <source>The owner of %@ hasn’t set it up properly and a secure connection can’t be created.</source>
+        <target>Chủ sở hữu của %@ chưa thiết lập đúng cách và không thể tạo kết nối an toàn.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate is invalid. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
         <source>You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.</source>
+        <target>Bạn có thể cần đăng nhập vào mạng Wi-Fi hoặc kiểm tra cài đặt VPN của mình. Nếu bạn đang dùng mạng công ty, nhóm hỗ trợ của bạn có thể cung cấp thông tin.</target>
         <note>On certificate error page, in the 'Advanced' section, suggests troubleshooting options.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
+        <target>%1$@ Không tin tưởng trang web này vì chứng chỉ tìm thấy không hợp lệ cho %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains why Firefox stopped the page from loading. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.</source>
+        <target>%1$@ không tin tưởng trang web này vì có vẻ như chứng chỉ được cung cấp chỉ có hiệu lực từ %2$@ ngày %3$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains that Firefox doesn't trust the site because of the date mismatch between the device and the certificate (certificate validity start date appears to be in the future). %1$@ is the app name (e.g. Firefox). %2$@ is the time and %3$@ is the date the certificate becomes valid.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>Trang web này chưa được thiết lập đúng. Người khác có thể thấy rằng bạn đang truy cập %@.</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
         <source>%@ didn’t load this page because it looks like the security configuration doesn’t match the previous page.
 
 Sometimes websites set up protections for themselves and people like you from unwanted interactions with other sites.</source>
+        <target>%@ đã không tải trang này vì có vẻ như cấu hình bảo mật không khớp với trang trước đó.
+
+Đôi khi các trang web thiết lập biện pháp bảo vệ cho chính họ và những người như bạn trước các tương tác không mong muốn với trang web khác.</target>
         <note>On error page, the description shown when there is a mismatch between the cross-origin security policy (either COOP or COEP) of the previous page and the requested page. %@ is the app name (e.g. Firefox). These policies are set up to protect the site and its users and therefore the error in connection is intended.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more about Cross Origin Opener Policies (COOP)…</source>
+        <target>Tìm hiểu thêm về Cross Origin Opener Policy (COOP)…</target>
         <note>On error page, a link to a support article about Cross Origin Opener Policies (COOP).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and you can’t add an exception to visit it.</source>
+        <target>Trang web này yêu cầu kết nối bảo mật và bạn không thể thêm ngoại lệ để truy cập.</target>
         <note>On error page, additional message displayed after the main description of the issue when loading the website. Only displayed when the site requires a secure connection (HSTS) and the requirement can't be bypassed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like your username, password, or email.</source>
+        <target>Ai đó giả vờ là trang web có thể cố gắng đánh cắp những thứ như tên người dùng, mật khẩu hoặc email của bạn.</target>
         <note>On error page, the description shown when a site asks for a username and password over a connection that isn't secure.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ không tin tưởng %2$@ vì kết nối không an toàn. Hãy thử đổi URL sang HTTPS.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ không thể tạo kết nối an toàn tới máy chủ tại %2$@.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
+        <target>Trang web này yêu cầu kết nối an toàn và không cho phép ngoại lệ.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
         <source>Be careful.
 Something doesn’t look right.</source>
+        <target>Hãy cẩn thận.
+Có điều gì đó không ổn.</target>
         <note>On error page, the title shown when Firefox blocks a website from loading because there may be a security issue with the site, such as a certificate error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
         <source>Try Again</source>
+        <target>Thử lại</target>
         <note>On error page, button to try loading the page again.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Wayback.Error.Checking.v155" xml:space="preserve">
@@ -9825,258 +9871,322 @@ Sent from %2$@ 🦊 %3$@</source>
     <body>
       <trans-unit id="TabGroups.Accessibility.DoneButton.v163" xml:space="preserve">
         <source>Done</source>
+        <target>Xong</target>
         <note>VoiceOver label for a checkmark button. It returns to browsing from the open tabs screen, finishes tab selection, closes the selected tabs panel, or saves changes in the tab group editor.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupColor.v163" xml:space="preserve">
         <source>Group color</source>
+        <target>Màu nhóm</target>
         <note>VoiceOver label for the set of tab group color options; only one color can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupIcon.v163" xml:space="preserve">
         <source>Group icon</source>
+        <target>Biểu tượng nhóm</target>
         <note>VoiceOver label for the set of tab group icon options; only one icon can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupNameRequired.v163" xml:space="preserve">
         <source>Group name required</source>
+        <target>Yêu cầu tên nhóm</target>
         <note>VoiceOver label for the tab group name field, not a validation error. The field must be filled in; its typed value is announced separately.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.MenuButton.v163" xml:space="preserve">
         <source>Tab groups menu</source>
+        <target>Menu nhóm thẻ</target>
         <note>VoiceOver label for the button above the grid of open tabs. Opens a menu for switching between tab groups and ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.NewTabButton.v163" xml:space="preserve">
         <source>New tab</source>
+        <target>Thẻ mới</target>
         <note>VoiceOver label for the plus button in the toolbar below the grid of open tabs. Opens a new tab.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.OptionsButton.v163" xml:space="preserve">
         <source>Tab group options</source>
+        <target>Tuỳ chọn nhóm thẻ</target>
         <note>VoiceOver label for the options button above the grid of open tabs. Opens the management menu for the current group or ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Cancel.v163" xml:space="preserve">
         <source>Cancel</source>
+        <target>Huỷ bỏ</target>
         <note>Button that cancels deleting or ungrouping a tab group and dismisses the dialogue window.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseAllTabs.v163" xml:space="preserve">
         <source>Close All Tabs (%@)</source>
+        <target>Đóng tất cả các thẻ (%@)</target>
         <note>Menu action in the open tabs screen and the browser toolbar. Closes all tabs in the current group, or all ungrouped tabs when viewing that list. %@ is the number of tabs. It can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseSelectionButton.v163" xml:space="preserve">
         <source>Close</source>
+        <target>Đóng</target>
         <note>Tab selection mode. Button that opens a menu with an action to close all selected tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseTabsOlderThan.v163" xml:space="preserve">
         <source>Close Tabs Older Than…</source>
+        <target>Đóng các thẻ cũ hơn…</target>
         <note>Item in the tab group management menu. Opens a secondary menu to close tabs older than a given time. Time options such as “1 Day Ago” are separate menu items.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Blue.v163" xml:space="preserve">
         <source>Blue</source>
+        <target>Xanh dương</target>
         <note>VoiceOver label for the blue color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Cyan.v163" xml:space="preserve">
         <source>Cyan</source>
+        <target>Xanh lơ</target>
         <note>VoiceOver label for the cyan color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Default.v163" xml:space="preserve">
         <source>Default, no color</source>
+        <target>Mặc định, không màu</target>
         <note>VoiceOver label for the default, no-color option in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Gray.v163" xml:space="preserve">
         <source>Gray</source>
+        <target>Xám</target>
         <note>VoiceOver label for the gray color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Green.v163" xml:space="preserve">
         <source>Green</source>
+        <target>Xanh lục</target>
         <note>VoiceOver label for the green color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Orange.v163" xml:space="preserve">
         <source>Orange</source>
+        <target>Da cam</target>
         <note>VoiceOver label for the orange color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Pink.v163" xml:space="preserve">
         <source>Pink</source>
+        <target>Hồng</target>
         <note>VoiceOver label for the pink color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Purple.v163" xml:space="preserve">
         <source>Purple</source>
+        <target>Tím</target>
         <note>VoiceOver label for the purple color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Red.v163" xml:space="preserve">
         <source>Red</source>
+        <target>Đỏ</target>
         <note>VoiceOver label for the red color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Yellow.v163" xml:space="preserve">
         <source>Yellow</source>
+        <target>Vàng</target>
         <note>VoiceOver label for the yellow color swatch in the tab group color picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteConfirmation.ConfirmButton.v163" xml:space="preserve">
         <source>Delete</source>
+        <target>Xoá</target>
         <note>Button in the confirmation dialogue that deletes the tab group and closes its tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroup.v163" xml:space="preserve">
         <source>Delete</source>
+        <target>Xoá</target>
         <note>Item in tab group management menu. Destructive action that deletes the tab group and closes its tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupMessage.v163" xml:space="preserve">
         <source>This closes all tabs (%@) in the group and permanently deletes the group.</source>
+        <target>Thao tác này sẽ đóng tất cả các thẻ (%@) trong nhóm và xoá vĩnh viễn nhóm.</target>
         <note>Message of the dialogue window to confirm deleting a tab group. %@ is the number of tabs that will be closed when the group is deleted; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupTitle.v163" xml:space="preserve">
         <source>Delete “%@”?</source>
+        <target>Xoá “%@”?</target>
         <note>Title of the dialogue window to confirm deleting a tab group. %@ is the name of the tab group as defined by the user.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeselectAll.v163" xml:space="preserve">
         <source>Deselect All</source>
+        <target>Bỏ chọn tất cả</target>
         <note>Tab selection mode - Button that clears the current tab selection.</note>
       </trans-unit>
       <trans-unit id="TabGroups.EditGroup.v163" xml:space="preserve">
         <source>Edit</source>
+        <target>Chỉnh sửa</target>
         <note>Quick action in tab group management menu. Opens the tab group editing panel.</note>
       </trans-unit>
       <trans-unit id="TabGroups.EditTabGroupTitle.v163" xml:space="preserve">
         <source>Edit Tab Group</source>
+        <target>Chỉnh sửa nhóm thẻ</target>
         <note>Title of the panel for editing an existing tab group.</note>
       </trans-unit>
       <trans-unit id="TabGroups.GroupName.v163" xml:space="preserve">
         <source>Group Name</source>
+        <target>Tên nhóm</target>
         <note>Placeholder for the required name field in the new or edit tab group panel.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.ArtPalette.v163" xml:space="preserve">
         <source>Art Palette</source>
+        <target>Bảng pha màu</target>
         <note>VoiceOver label for the artist’s paint palette icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bed.v163" xml:space="preserve">
         <source>Bed</source>
+        <target>Giường</target>
         <note>VoiceOver label for the bed icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Bolt.v163" xml:space="preserve">
         <source>Lightning Bolt</source>
+        <target>Tia sét</target>
         <note>VoiceOver label for the lightning bolt icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Book.v163" xml:space="preserve">
         <source>Book</source>
+        <target>Sách</target>
         <note>VoiceOver label for the book icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Briefcase.v163" xml:space="preserve">
         <source>Briefcase</source>
+        <target>Cặp tài liệu</target>
         <note>VoiceOver label for the briefcase icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Car.v163" xml:space="preserve">
         <source>Car</source>
+        <target>Ô tô</target>
         <note>VoiceOver label for the car icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Cart.v163" xml:space="preserve">
         <source>Cart</source>
+        <target>Xe đẩy hàng</target>
         <note>VoiceOver label for the shopping cart icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Chart.v163" xml:space="preserve">
         <source>Bar chart</source>
+        <target>Biểu đồ cột</target>
         <note>VoiceOver label for the bar chart icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Cloud.v163" xml:space="preserve">
         <source>Cloud</source>
+        <target>Đám mây</target>
         <note>VoiceOver label for the cloud icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Controller.v163" xml:space="preserve">
         <source>Controller</source>
+        <target>Tay cầm chơi game</target>
         <note>VoiceOver label for the game controller icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Default.v163" xml:space="preserve">
         <source>Default, tab stack</source>
+        <target>Mặc định, chồng thẻ</target>
         <note>VoiceOver label for the default tab stack icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Dumbbell.v163" xml:space="preserve">
         <source>Dumbbell</source>
+        <target>Tạ tay</target>
         <note>VoiceOver label for the dumbbell icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Education.v163" xml:space="preserve">
         <source>Education</source>
+        <target>Giáo dục</target>
         <note>VoiceOver label for the graduation cap icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Field.v163" xml:space="preserve">
         <source>Soccer ball</source>
+        <target>Quả bóng đá</target>
         <note>VoiceOver label for the soccer ball icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Fire.v163" xml:space="preserve">
         <source>Fire</source>
+        <target>Lửa</target>
         <note>VoiceOver label for the fire icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Flower.v163" xml:space="preserve">
         <source>Flower</source>
+        <target>Bông hoa</target>
         <note>VoiceOver label for the flower icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Gift.v163" xml:space="preserve">
         <source>Gift</source>
+        <target>Quà tặng</target>
         <note>VoiceOver label for the gift icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Hammer.v163" xml:space="preserve">
         <source>Hammer</source>
+        <target>Búa</target>
         <note>VoiceOver label for the hammer icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Headphones.v163" xml:space="preserve">
         <source>Headphones</source>
+        <target>Tai nghe</target>
         <note>VoiceOver label for the headphones icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Heart.v163" xml:space="preserve">
         <source>Heart</source>
+        <target>Trái tim</target>
         <note>VoiceOver label for the heart icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.House.v163" xml:space="preserve">
         <source>House</source>
+        <target>Ngôi nhà</target>
         <note>VoiceOver label for the house icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Image.v163" xml:space="preserve">
         <source>Image</source>
+        <target>Hình ảnh</target>
         <note>VoiceOver label for the photograph icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Lightbulb.v163" xml:space="preserve">
         <source>Lightbulb</source>
+        <target>Bóng đèn</target>
         <note>VoiceOver label for the lightbulb icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.List.v163" xml:space="preserve">
         <source>Bullet List</source>
+        <target>Danh sách dấu đầu dòng</target>
         <note>VoiceOver label for the list icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Map.v163" xml:space="preserve">
         <source>Map</source>
+        <target>Bản đồ</target>
         <note>VoiceOver label for the map icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.PartyPopper.v163" xml:space="preserve">
         <source>Party Popper</source>
+        <target>Pháo giấy</target>
         <note>VoiceOver label for the party popper icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Paw.v163" xml:space="preserve">
         <source>Paw</source>
+        <target>Dấu chân thú</target>
         <note>VoiceOver label for the paw icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.People.v163" xml:space="preserve">
         <source>People</source>
+        <target>Mọi người</target>
         <note>VoiceOver label for the people icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Plane.v163" xml:space="preserve">
         <source>Plane</source>
+        <target>Máy bay</target>
         <note>VoiceOver label for the airplane icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Popcorn.v163" xml:space="preserve">
         <source>Popcorn</source>
+        <target>Bỏng ngô</target>
         <note>VoiceOver label for the popcorn icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.PulseLine.v163" xml:space="preserve">
         <source>Pulse Line</source>
+        <target>Đường nhịp tim</target>
         <note>VoiceOver label for the heartbeat line icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Smiley.v163" xml:space="preserve">
         <source>Smiley</source>
+        <target>Mặt cười</target>
         <note>VoiceOver label for the smiling face icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Sparkles.v163" xml:space="preserve">
         <source>Sparkle</source>
+        <target>Lấp lánh</target>
         <note>VoiceOver label for the sparkles icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Star.v163" xml:space="preserve">
         <source>Star</source>
+        <target>Ngôi sao</target>
         <note>VoiceOver label for the star icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Wallet.v163" xml:space="preserve">
         <source>Wallet</source>
+        <target>Ví</target>
         <note>VoiceOver label for the wallet icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ManageTitle.v163" xml:space="preserve">
