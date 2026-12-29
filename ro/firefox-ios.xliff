@@ -266,7 +266,7 @@
       </trans-unit>
       <trans-unit id="DefaultBrowserCard.PeaceOfMind.Description.v108" xml:space="preserve">
         <source>Firefox blocks 3,000+ trackers per user each month on average. Make us your default browser for privacy peace of mind.</source>
-        <target>Firefox blochează, în medie, peste 3.000 de elemente de urmărire per user în fiecare lună. Fă-l browserul implicit pentru confidențialitate și liniște interioară.</target>
+        <target>Firefox blochează, în medie, peste 3.000 de elemente de urmărire per utilizator în fiecare lună. Fă-l browserul implicit pentru confidențialitate și liniște interioară.</target>
         <note>Description for small home tab banner that allows the user to switch their default browser to Firefox.</note>
       </trans-unit>
       <trans-unit id="DefaultBrowserCard.PeaceOfMind.Title.v108" xml:space="preserve">
@@ -3974,7 +3974,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="TodayWidget.TopSitesGalleryDescription" xml:space="preserve">
         <source>Add shortcuts to frequently and recently visited sites.</source>
-        <target>Adaugă scurtături către site-uri vizitate frecvent și recent.</target>
+        <target>Adaugă comenzi rapide către site-uri vizitate frecvent și recent.</target>
         <note>Description for top sites widget to add Firefox top sites shotcuts to home screen</note>
       </trans-unit>
       <trans-unit id="TodayWidget.TopSitesGalleryTitle" xml:space="preserve">
@@ -6336,7 +6336,7 @@ Private Tab</source>
       </trans-unit>
       <trans-unit id="MainMenu.Submenus.Tools.AccessibilityLabels.Share.Title.v144" xml:space="preserve">
         <source>Share</source>
-        <target>Distribuie</target>
+        <target>Partajează</target>
         <note>On the main menu, the accessibility label for the action (Share with others) that will take the user/open (to) the Share submenu.</note>
       </trans-unit>
       <trans-unit id="MainMenu.Submenus.Tools.AccessibilityLabels.Zoom.Subtitle.v132" xml:space="preserve">
@@ -6796,6 +6796,7 @@ You can try to sign in and return to %1$@ after.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.AccountSignIn.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem signing in</source>
+        <target>Se pare că a apărut o problemă la autentificare</target>
         <note>On error page, the title shown when a site that uses a Mozilla account for sign in sends a bad request.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.BadCertDomain.AdvancedButton.v149" xml:space="preserve">
@@ -6880,16 +6881,21 @@ You can try to sign in and return to %1$@ after.</source>
       </trans-unit>
       <trans-unit id="NativeErrorPage.ErrorCodeLabel.v162" xml:space="preserve">
         <source>Error code: %@</source>
+        <target>Cod eroare: %@</target>
         <note>On error page, the label for the error code. %@ is the error code (e.g. SSL_ERROR_BAD_CERT_DOMAIN).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.Description.v162" xml:space="preserve">
         <source>%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.
 
 Check your connection settings and try again.</source>
+        <target>%1$@ nu s-a putut conecta la %2$@. Este posibil ca site-ul să fie indisponibil temporar, să fi fost mutat la altă adresă sau conexiunea să fie blocată de firewall-ul sau proxy-ul tău.
+
+Verifică setările conexiunii și încearcă din nou.</target>
         <note>On error page, the description for a generic error when loading a website. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Generic.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>Se pare că există o problemă cu acest site</target>
         <note>On error page, the title for a generic error when loading a webpage.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GenericError.Description.v134" xml:space="preserve">
@@ -6933,14 +6939,17 @@ Verifică setările conexiunii și încearcă din nou.</target>
       </trans-unit>
       <trans-unit id="NativeErrorPage.GoBackButton.v162" xml:space="preserve">
         <source>Go Back (Recommended)</source>
+        <target>Înapoi (Recomandat)</target>
         <note>On error page, button that takes the user back to the previous page. Displayed when Firefox stops a page from loading because of suspicious elements and displays an error page instead. This is the recommended action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.Description.v162" xml:space="preserve">
         <source>Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.</source>
+        <target>Încearcă să te conectezi pe un alt dispozitiv. Verifică modemul sau routerul. Deconectează-te și reconectează-te la Wi-Fi.</target>
         <note>On error page, troubleshooting suggestions shown when websites can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternet.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with your internet connection</source>
+        <target>Se pare că ai o problemă cu conexiunea la internet</target>
         <note>On error page, title shown when the requested website can't load because the device isn't connected to the internet.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoInternetConnection.Description.v131" xml:space="preserve">
@@ -6957,46 +6966,59 @@ Verifică setările conexiunii și încearcă din nou.</target>
         <source>%@ sent back an empty page.
 
 Check to make sure you’ve typed the website address correctly and try again in a few moments.</source>
+        <target>%@ a trimis înapoi o pagină goală.
+
+Verifică dacă ai introdus corect adresa site-ului web și încearcă din nou peste câteva momente.</target>
         <note>On error page, message shown when a site sends back an empty page. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.NoResponse.TitleLabel.v162" xml:space="preserve">
         <source>Looks like there’s a problem with this site</source>
+        <target>Se pare că e o problemă cu acest site</target>
         <note>On error page, title shown when a site sends back an empty page.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.CollapsedValue.v163" xml:space="preserve">
         <source>Collapsed</source>
+        <target>Restrâns</target>
         <note>On error page, VoiceOver accessibility value read for the 'Advanced' section header when the section is collapsed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ExpandedValue.v163" xml:space="preserve">
         <source>Expanded</source>
+        <target>Extins</target>
         <note>On error page, VoiceOver accessibility value read for the 'Advanced' section header when the section is expanded.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more…</source>
+        <target>Află mai multe…</target>
         <note>On error page, in the expanded 'Advanced' section, a link to a support article about the error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ProceedButton.v162" xml:space="preserve">
         <source>Proceed to Site (Risky)</source>
+        <target>Mergi la site (Riscant)</target>
         <note>On error page, in the 'Advanced' section, a button to proceed with loading the suspicious site despite concerns. This is a risky/dangerous action.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.Summary.v162" xml:space="preserve">
         <source>This site doesn’t allow connections that aren’t secure.</source>
+        <target>Acest site nu permite conexiuni nesecurizate.</target>
         <note>On error page, summary of the issue displayed under the 'Advanced' title.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.TitleLabel.v162" xml:space="preserve">
         <source>Advanced</source>
+        <target>Avansat</target>
         <note>On error page, title of the section that shows more details about the error and additional advanced options for the user. Tapping it expands the section.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.Advanced.ViewCertificateButton.v162" xml:space="preserve">
         <source>View Site Certificate</source>
+        <target>Vezi certificatul site-ului</target>
         <note>On error page, in the 'Advanced' section, a button to display the site's certificate details.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.BadDomain.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.</source>
+        <target>Cineva care pretinde a fi site-ul ar putea încerca să îți fure datele personale. În plus, setările de conexiune ar putea fi configurate incorect.</target>
         <note>On certificate error page, displayed when the site's certificate doesn't match the site's address.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because it couldn’t prove it meets public certificate transparency requirements.</source>
+        <target>%1$@ nu are încredere în %2$@ deoarece nu a putut dovedi că îndeplinește cerințele de transparență a certificatelor publice.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate doesn't meet Firefox's transparency requirements. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
