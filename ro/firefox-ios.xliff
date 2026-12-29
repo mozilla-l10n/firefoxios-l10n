@@ -7023,6 +7023,7 @@ Verifică dacă ai introdus corect adresa site-ului web și încearcă din nou p
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.</source>
+        <target>Cineva care pretinde a fi site-ul ar putea încerca să fure ceva, cum ar fi informații despre cardul de credit, parole sau adrese de e-mail.</target>
         <note>On certificate error page, the description explaining the security risk of visiting the site when the certificate can't be trusted.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
@@ -7039,6 +7040,7 @@ Verifică dacă ai introdus corect adresa site-ului web și încearcă din nou p
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162" xml:space="preserve">
         <source>The owner of %@ hasn’t set it up properly and a secure connection can’t be created.</source>
+        <target>Proprietarul %@ nu l-a configurat corect și nu se poate crea o conexiune securizată.</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when the site's certificate is invalid. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NetworkTip.v162" xml:space="preserve">
@@ -7047,6 +7049,7 @@ Verifică dacă ai introdus corect adresa site-ului web și încearcă din nou p
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotValidForSite.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.</source>
+        <target>%1$@ nu are încredere în acest site deoarece certificatul găsit nu este valid pentru %2$@.</target>
         <note>On certificate error page, in the 'Advanced' section, explains why Firefox stopped the page from loading. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162" xml:space="preserve">
@@ -7065,14 +7068,17 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162" xml:space="preserve">
         <source>Learn more about Cross Origin Opener Policies (COOP)…</source>
+        <target>Află mai multe despre Politicile privind deschiderile de origine încrucișată (Cross Origin Opener Policies, COOP)…</target>
         <note>On error page, a link to a support article about Cross Origin Opener Policies (COOP).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and you can’t add an exception to visit it.</source>
+        <target>Site-ul necesită o conexiune securizată și nu poți adăuga o excepție ca să intri pe el.</target>
         <note>On error page, additional message displayed after the main description of the issue when loading the website. Only displayed when the site requires a secure connection (HSTS) and the requirement can't be bypassed.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Description.v162" xml:space="preserve">
         <source>Someone pretending to be the site could try to steal things like your username, password, or email.</source>
+        <target>Cineva care pretinde a fi site-ul ar putea încerca să fure ceva, cum ar fi numele de utilizator, parola sau adresa de e-mail.</target>
         <note>On error page, the description shown when a site asks for a username and password over a connection that isn't secure.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
@@ -7085,15 +7091,19 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
+        <target>Site-ul necesită o conexiune securizată și nu va permite o excepție.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
         <source>Be careful.
 Something doesn’t look right.</source>
+        <target>Ai grijă.
+Ceva nu pare în regulă.</target>
         <note>On error page, the title shown when Firefox blocks a website from loading because there may be a security issue with the site, such as a certificate error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
         <source>Try Again</source>
+        <target>Încearcă din nou</target>
         <note>On error page, button to try loading the page again.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Wayback.Error.Checking.v155" xml:space="preserve">
@@ -8856,7 +8866,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.AIControls.AIPoweredFeaturesSection.BlockedStatusDescriptionV2.v151" xml:space="preserve">
         <source>**Blocked**: You won’t see and can’t use the feature. For on-device AI, any downloaded models are removed.</source>
-        <target>**Blocat**: Nu vei vedea și nu poți utiliza funcționalitatea. Pentru AI pe dispozitiv, sunt eliminate orice modele descărcate.</target>
+        <target>**Blocată**: Nu vei vedea și nu poți utiliza funcționalitatea. Pentru AI pe dispozitiv, sunt eliminate orice modele descărcate.</target>
         <note>In the AI Controls settings, in the AI powered features section, this is the text that what the blocked status means. The content between the ** ** is bolded. Please do not remove these in translation.</note>
       </trans-unit>
       <trans-unit id="Settings.AIControls.AIPoweredFeaturesSection.PageSummariesSection.Message.v151" xml:space="preserve">
@@ -10256,6 +10266,7 @@ Trimis de la %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.ShowSelectedTabs.v163" xml:space="preserve">
         <source>Show Selected (%@)</source>
+        <target>Afișează selecțiile (%@)</target>
         <note>Button that opens a panel containing the selected tabs. %@ is the number of selected tabs; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.SwitchTabGroups.v163" xml:space="preserve">
@@ -10285,6 +10296,7 @@ Trimis de la %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.UngroupedTabsCountTitle.v163" xml:space="preserve">
         <source>Tabs (%@)</source>
+        <target>File (%@)</target>
         <note>Name of the ungrouped tab list. %@ is the formatted number of ungrouped tabs and can be 0, 1, or more. The wording must work for every count.</note>
       </trans-unit>
     </body>
@@ -10929,6 +10941,7 @@ Trimis de la %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="VPN.LaunchReconnect.ConnectingLabel.v162" xml:space="preserve">
         <source>Connecting to VPN…</source>
+        <target>Se conectează la VPN…</target>
         <note>Shown with a loading spinner over the whole browser when the app opens and the VPN, which was on when the app was last closed, is reconnecting. Browsing is blocked until it finishes.</note>
       </trans-unit>
       <trans-unit id="VPN.LocationPicker.LocationUnavailableBody.v162" xml:space="preserve">
@@ -11365,7 +11378,7 @@ Trimis de la %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="PzSrmZ-eHmH1H" xml:space="preserve">
         <source>Just to confirm, you wanted ‘Clear Private Tabs’?</source>
-        <target>Doar pentru confirmare, vrei „Șterge filele private”?</target>
+        <target>Doar pentru confirmare, vrei „Elimină filele private”?</target>
         <note>Accessibility label to confirm the Clear Private Tabs selection</note>
       </trans-unit>
       <trans-unit id="PzSrmZ-scEmjs" xml:space="preserve">
@@ -11405,7 +11418,7 @@ Trimis de la %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="fi3W24-eHmH1H" xml:space="preserve">
         <source>There are ${count} options matching ‘Clear Private Tabs’.</source>
-        <target>Există ${count} (de) opțiuni care se potrivesc cu „Șterge filele private”.</target>
+        <target>Există ${count} (de) opțiuni care se potrivesc cu „Elimină filele private”.</target>
         <note>Label showing how many widgets match ‘Clear Private Tabs’. ${count} is a placeholder fo the number of widgets.</note>
       </trans-unit>
       <trans-unit id="fi3W24-scEmjs" xml:space="preserve">
