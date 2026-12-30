@@ -7034,6 +7034,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.DeviceClock.v162" xml:space="preserve">
         <source>Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.</source>
+        <target>ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਦੀ ਘੜੀ %1$@ %2$@ ਸੈੱਟ ਹੈ। ਜੇ ਇਹ ਸਹੀ ਹੈ ਤਾਂ ਸਾਈਟ ਨਾਲ ਸਮੱਸਿਆ ਹੋ ਸਕਦੀ ਹੈ। ਜੇ ਇਹ ਗਲਤ ਹੈ ਤਾਂ ਆਪਣੇ ਡਿਵਾਈਸ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਨੂੰ ਬਦਲੋ।</target>
         <note>On certificate error page, in the 'Advanced' section, displayed when there are certificate date errors (date on device conflicts with validity date on certificate). %1$@ is the device's current time and %2$@ is the device's current date, displayed in the locale's format.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadCert.Expired.Summary.v162" xml:space="preserve">
@@ -7064,6 +7065,7 @@ Check to make sure you’ve typed the website address correctly and try again in
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.BadECHConfig.Description.v162" xml:space="preserve">
         <source>This site isn’t set up correctly. Someone might be able to see that you are visiting %@.</source>
+        <target>ਇਹ ਸਾਈਟ ਠੀਕ ਤਰ੍ਹਾਂ ਸੈੱਟ ਅੱਪ ਨਹੀਂ ਕੀਤੀ ਹੈ। ਸ਼ਾਇਦ ਕੋਈ ਵੇਖ ਸਕਦਾ ਹੈ ਕਿ ਤੁਸੀਂ %@ ਨੂੰ ਖੋਲ੍ਹਿਆ ਹੈ।</target>
         <note>On error page, the description shown when the site's Encrypted Client Hello (ECH) setup is broken, which could expose the user's activity to third parties. %@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.CrossOriginPolicy.Description.v162" xml:space="preserve">
@@ -7089,14 +7091,17 @@ Sometimes websites set up protections for themselves and people like you from un
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>ਕਨੈਕਸ਼ਨ ਸੁਰੱਖਿਅਤ ਨਾ ਹੋਣ ਕਰਕੇ %1$@ %2$@ ਉੱਤੇ ਭਰੋਸਾ ਨਹੀਂ ਕਰਦਾ ਹੈ। URL ਨੂੰ HTTPS ਵਿੱਚ ਬਦਲ ਕੇ ਅਜ਼ਮਾਓ।</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ %2$@ ਉੱਤੇ ਮੌਜੂਦ ਸਰਵਰ ਨਾਲ ਇੱਕ ਸੁਰੱਖਿਅਤ ਕਨੈਕਸ਼ਨ ਨਹੀਂ ਬਣਾ ਸਕਦਾ ਹੈ।</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
+        <target>ਇਸ ਸਾਈਟ ਲਈ ਇੱਕ ਸੁਰੱਖਿਅਤ ਕਨੈਕਸ਼ਨ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਛੋਟ ਦੀ ਮਨਜ਼ੂਰੀ ਨਹੀਂ ਹੋਵੇਗੀ।</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
@@ -9121,6 +9126,7 @@ Secondary button on the onboarding card that prompts users to enable syncing for
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Alert.Body.v162" xml:space="preserve">
         <source>%@ will stop syncing this device with your account. Your browsing data stays on this device.</source>
+        <target>%@ ਇਸ ਡਿਵਾਈਸ ਨੂੰ ਤੁਹਾਡੇ ਖਾਤੇ ਨਾਲ ਸਿੰਕ ਕਰਨ ਰੋਕੇਗੀ। ਤੁਹਾਡਾ ਬਰਾਊਜ਼ ਕਰਨ ਵਾਲਾ ਡਾਟਾ ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦਾ ਹੈ।</target>
         <note>Body of the disconnect confirmation dialog. Explains that syncing stops but local browsing data is preserved on the device. %@ is the app name (e.g. Firefox).</note>
       </trans-unit>
       <trans-unit id="Settings.Disconnect.Alert.Title.v162" xml:space="preserve">
@@ -9896,6 +9902,7 @@ Sent from %2$@ 🦊 %3$@</source>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.TabsButtonInGroup.v163" xml:space="preserve">
         <source>Tabs in %@</source>
+        <target>%@ ਵਿੱਚ ਟੈਬਾਂ</target>
         <note>VoiceOver label for the tabs button in the browser toolbar while a tab group is shown. %@ is the name of the tab group. The number of tabs in the group is read out separately.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Cancel.v163" xml:space="preserve">
@@ -9980,6 +9987,7 @@ Sent from %2$@ 🦊 %3$@</source>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupMessage.v163" xml:space="preserve">
         <source>This closes all tabs (%@) in the group and permanently deletes the group.</source>
+        <target>ਇਹ ਗਰੁੱਪ ਵਿੱਚ ਸਾਰੀਆਂ ਟੈਬਾਂ (%@) ਨੂੰ ਬੰਦ ਕਰਦਾ ਹੈ, ਅਤੇ ਗਰੁੱਪ ਨੂੰ ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਹਟਾਉਂਦਾ ਹੈ।</target>
         <note>Message of the dialogue window to confirm deleting a tab group. %@ is the number of tabs that will be closed when the group is deleted; it can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.DeleteGroupTitle.v163" xml:space="preserve">
