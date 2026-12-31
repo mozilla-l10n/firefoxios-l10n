@@ -7098,23 +7098,29 @@ Kelkfoje retejoj aldonas protektojn por si mem kaj por personoj kiel vi por evit
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162" xml:space="preserve">
         <source>%1$@ doesn’t trust %2$@ because the connection isn’t secure. Try changing the URL to HTTPS.</source>
+        <target>%1$@ ne fidas %2$@ ĉar la konekto ne estas sekura. Provu ŝanĝi la retadreson al HTTPS.</target>
         <note>On error page, shown under the 'Advanced' title when a site asks for a username and password over a connection that isn't secure. Suggestion to change the protocol in the URL from http:// to https:// and try again. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.Description.v162" xml:space="preserve">
         <source>%1$@ can’t create a secure connection to the server at %2$@.</source>
+        <target>%1$@ ne povas krei sekuran konekton kun la servilo ĉe %2$@.</target>
         <note>On error page, the description shown when the app and the server don't share a supported way to encrypt the connection. %1$@ is the app name (e.g. Firefox). %2$@ is the site address (e.g. example.com).</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162" xml:space="preserve">
         <source>This site requires a secure connection, and won’t allow an exception.</source>
+        <target>Tiu ĉi retejo postulas sekuran konekton kaj ĝi ne akceptas esceptojn.</target>
         <note>On error page, when the browser and site can't agree on an encryption method, additional message displayed if the site requires a secure connection (HSTS), which the browser can't create.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Security.TitleLabel.v162" xml:space="preserve">
         <source>Be careful.
 Something doesn’t look right.</source>
+        <target>Estu singarda.
+Io ne ĝustas.</target>
         <note>On error page, the title shown when Firefox blocks a website from loading because there may be a security issue with the site, such as a certificate error.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.TryAgainButton.v162" xml:space="preserve">
         <source>Try Again</source>
+        <target>Provi denove</target>
         <note>On error page, button to try loading the page again.</note>
       </trans-unit>
       <trans-unit id="NativeErrorPage.Wayback.Error.Checking.v155" xml:space="preserve">
@@ -9868,50 +9874,62 @@ Sendita el %2$@ 🦊 %3$@</target>
     <body>
       <trans-unit id="TabGroups.Accessibility.DoneButton.v163" xml:space="preserve">
         <source>Done</source>
+        <target>Farita</target>
         <note>VoiceOver label for a checkmark button. It returns to browsing from the open tabs screen, finishes tab selection, closes the selected tabs panel, or saves changes in the tab group editor.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupColor.v163" xml:space="preserve">
         <source>Group color</source>
+        <target>Koloro por grupo</target>
         <note>VoiceOver label for the set of tab group color options; only one color can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupIcon.v163" xml:space="preserve">
         <source>Group icon</source>
+        <target>Emblemo por grupo</target>
         <note>VoiceOver label for the set of tab group icon options; only one icon can be selected.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.GroupNameRequired.v163" xml:space="preserve">
         <source>Group name required</source>
+        <target>Nomo de grupo postulata</target>
         <note>VoiceOver label for the tab group name field, not a validation error. The field must be filled in; its typed value is announced separately.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.MenuButton.v163" xml:space="preserve">
         <source>Tab groups menu</source>
+        <target>Menuo de grupo de langetoj</target>
         <note>VoiceOver label for the button above the grid of open tabs. Opens a menu for switching between tab groups and ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.NewTabButton.v163" xml:space="preserve">
         <source>New tab</source>
+        <target>Nova langeto</target>
         <note>VoiceOver label for the plus button in the toolbar below the grid of open tabs. Opens a new tab.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.OptionsButton.v163" xml:space="preserve">
         <source>Tab group options</source>
+        <target>Parametroj por grupo de langetoj</target>
         <note>VoiceOver label for the options button above the grid of open tabs. Opens the management menu for the current group or ungrouped tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Accessibility.TabsButtonInGroup.v163" xml:space="preserve">
         <source>Tabs in %@</source>
+        <target>Langetoj en %@</target>
         <note>VoiceOver label for the tabs button in the browser toolbar while a tab group is shown. %@ is the name of the tab group. The number of tabs in the group is read out separately.</note>
       </trans-unit>
       <trans-unit id="TabGroups.Cancel.v163" xml:space="preserve">
         <source>Cancel</source>
+        <target>Nuligi</target>
         <note>Button that cancels deleting or ungrouping a tab group and dismisses the dialogue window.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseAllTabs.v163" xml:space="preserve">
         <source>Close All Tabs (%@)</source>
+        <target>Fermi ĉiujn langetojn (%@)</target>
         <note>Menu action in the open tabs screen and the browser toolbar. Closes all tabs in the current group, or all ungrouped tabs when viewing that list. %@ is the number of tabs. It can be 1.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseSelectionButton.v163" xml:space="preserve">
         <source>Close</source>
+        <target>Fermi</target>
         <note>Tab selection mode. Button that opens a menu with an action to close all selected tabs.</note>
       </trans-unit>
       <trans-unit id="TabGroups.CloseTabsOlderThan.v163" xml:space="preserve">
         <source>Close Tabs Older Than…</source>
+        <target>Fermi langetojn de antaŭ pli ol…</target>
         <note>Item in the tab group management menu. Opens a secondary menu to close tabs older than a given time. Time options such as “1 Day Ago” are separate menu items.</note>
       </trans-unit>
       <trans-unit id="TabGroups.ColorNames.Blue.v163" xml:space="preserve">
@@ -10076,50 +10094,62 @@ Sendita el %2$@ 🦊 %3$@</target>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Lightbulb.v163" xml:space="preserve">
         <source>Lightbulb</source>
+        <target>Lumpilko</target>
         <note>VoiceOver label for the lightbulb icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.List.v163" xml:space="preserve">
         <source>Bullet List</source>
+        <target>Punkta listo</target>
         <note>VoiceOver label for the list icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Map.v163" xml:space="preserve">
         <source>Map</source>
+        <target>Mapo</target>
         <note>VoiceOver label for the map icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.PartyPopper.v163" xml:space="preserve">
         <source>Party Popper</source>
+        <target>Ĵetilo de konfetoj</target>
         <note>VoiceOver label for the party popper icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Paw.v163" xml:space="preserve">
         <source>Paw</source>
+        <target>Piedo</target>
         <note>VoiceOver label for the paw icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.People.v163" xml:space="preserve">
         <source>People</source>
+        <target>Personoj</target>
         <note>VoiceOver label for the people icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Plane.v163" xml:space="preserve">
         <source>Plane</source>
+        <target>Aviadilo</target>
         <note>VoiceOver label for the airplane icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Popcorn.v163" xml:space="preserve">
         <source>Popcorn</source>
+        <target>Pufmaizo</target>
         <note>VoiceOver label for the popcorn icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.PulseLine.v163" xml:space="preserve">
         <source>Pulse Line</source>
+        <target>Pulsa linio</target>
         <note>VoiceOver label for the heartbeat line icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Smiley.v163" xml:space="preserve">
         <source>Smiley</source>
+        <target>Ridetanta mieno</target>
         <note>VoiceOver label for the smiling face icon in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Sparkles.v163" xml:space="preserve">
         <source>Sparkle</source>
+        <target>Brilo</target>
         <note>VoiceOver label for the sparkles icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Star.v163" xml:space="preserve">
         <source>Star</source>
+        <target>Stelo</target>
         <note>VoiceOver label for the star icon option in the tab group icon picker.</note>
       </trans-unit>
       <trans-unit id="TabGroups.IconNames.Wallet.v163" xml:space="preserve">
